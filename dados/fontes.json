@@ -1,23 +1,23 @@
 {
- "gerado_em": "2026-12-07T22:52:38Z",
+ "gerado_em": "2026-12-11T02:38:41Z",
  "fontes": [
   {
    "nome": "PCI Concursos",
    "tipo": "agregador",
    "url": "https://www.pciconcursos.com.br/concursos/sudeste/",
    "papel": "Descoberta de concursos abertos (seção SP e nacional)",
-   "quando": "2026-12-07T22:52:38Z",
+   "quando": "2026-12-11T02:38:41Z",
    "ok": true,
-   "itens": 199,
+   "itens": 201,
    "erro": null,
-   "obs": "188 na seção SP, 4 na nacional, 9 federais de outros estados; 23 páginas de detalhe lidas nesta execução"
+   "obs": "191 na seção SP, 3 na nacional, 9 federais de outros estados; 29 páginas de detalhe lidas nesta execução"
   },
   {
    "nome": "Nosso Rumo",
    "tipo": "banca",
    "url": "https://www.nossorumo.org.br/",
    "papel": "Fonte primária: datas de inscrição, prova e resultado",
-   "quando": "2026-12-07T22:52:38Z",
+   "quando": "2026-12-11T02:38:41Z",
    "ok": true,
    "itens": 69,
    "erro": null,
@@ -28,20 +28,20 @@
    "tipo": "banca",
    "url": "https://www.institutomais.org.br/Concursos/ConcursosAbertos",
    "papel": "Fonte primária: confirma concursos com inscrições abertas",
-   "quando": "2026-12-07T22:52:38Z",
+   "quando": "2026-12-11T02:38:41Z",
    "ok": true,
-   "itens": 7,
+   "itens": 5,
    "erro": null,
-   "obs": "11 registros confirmados na banca"
+   "obs": "5 registros confirmados na banca"
   },
   {
    "nome": "Concursos no Brasil",
    "tipo": "agregador",
    "url": "https://concursosnobrasil.com/concursos/sp/",
    "papel": "Checagem cruzada do PCI",
-   "quando": "2026-12-07T22:52:38Z",
+   "quando": "2026-12-11T02:38:41Z",
    "ok": true,
-   "itens": 105,
+   "itens": 100,
    "erro": null,
    "obs": "2 registros que não estavam no PCI"
   },
@@ -50,18 +50,18 @@
    "tipo": "oficial",
    "url": "https://pncp.gov.br",
    "papel": "Fase anterior ao edital: contratação da banca organizadora",
-   "quando": "2026-12-07T22:52:38Z",
+   "quando": "2026-12-11T02:38:41Z",
    "ok": true,
-   "itens": 333,
+   "itens": 460,
    "erro": null,
-   "obs": "700 contratações lidas; 4 consultas falharam"
+   "obs": "1900 contratações lidas; 1 consultas falharam"
   },
   {
    "nome": "Diário Oficial do Estado de SP",
    "tipo": "oficial",
    "url": "https://www.doe.sp.gov.br",
    "papel": "Autorizações de concurso na esfera estadual",
-   "quando": "2026-12-07T22:52:38Z",
+   "quando": "2026-12-11T02:38:41Z",
    "ok": true,
    "itens": 9,
    "erro": null,
@@ -72,10 +72,10 @@
    "tipo": "oficial",
    "url": "https://queridodiario.ok.org.br",
    "papel": "Diários oficiais de 116 municípios: autorizações, comissões e contratações",
-   "quando": "2026-12-07T22:52:38Z",
+   "quando": "2026-12-11T02:38:41Z",
    "ok": false,
    "itens": 0,
-   "erro": "Querido Diário: API não respondeu. SSLError em https://api.queridodiario.ok.org.br/gazettes",
+   "erro": "ReadTimeout em https://api.queridodiario.org.br/gazettes",
    "obs": null
   }
  ],
