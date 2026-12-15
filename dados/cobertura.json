@@ -1,9 +1,10 @@
 {
- "gerado_em": "2026-12-11T02:38:41Z",
+ "gerado_em": "2026-12-15T06:39:32Z",
  "resumo": {
   "PNCP (obrigatório)": 254,
-  "sem cobertura": 222,
-  "PNCP (já publicou)": 169
+  "Querido Diário": 36,
+  "sem cobertura": 185,
+  "PNCP (já publicou)": 170
  },
  "municipios": [
   {
@@ -22,7 +23,7 @@
    "nome": "Adolfo",
    "regiao": "São José do Rio Preto e Barretos (DDD 17)",
    "populacao": 4529,
-   "pre_edital": "sem cobertura",
+   "pre_edital": "Querido Diário",
    "pncp_visto_em": null,
    "querido_diario": true,
    "abertos": 1,
@@ -34,7 +35,7 @@
    "regiao": "Campinas e Piracicaba (DDD 19)",
    "populacao": 32884,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 0,
    "futuros": 1
@@ -45,7 +46,7 @@
    "regiao": "Bauru, Marília e Botucatu (DDD 14)",
    "populacao": 39084,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -58,7 +59,7 @@
    "pre_edital": "sem cobertura",
    "pncp_visto_em": null,
    "querido_diario": false,
-   "abertos": 1,
+   "abertos": 0,
    "futuros": 0
   },
   {
@@ -78,10 +79,10 @@
    "regiao": "São José do Rio Preto e Barretos (DDD 17)",
    "populacao": 3456,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
-   "abertos": 1,
-   "futuros": 0
+   "abertos": 0,
+   "futuros": 1
   },
   {
    "codigo_ibge": "3501004",
@@ -89,7 +90,7 @@
    "regiao": "Ribeirão Preto, Araraquara e Franca (DDD 16)",
    "populacao": 17234,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 0
@@ -99,7 +100,7 @@
    "nome": "Alto Alegre",
    "regiao": "Presidente Prudente e Araçatuba (DDD 18)",
    "populacao": 3866,
-   "pre_edital": "sem cobertura",
+   "pre_edital": "Querido Diário",
    "pncp_visto_em": null,
    "querido_diario": true,
    "abertos": 0,
@@ -124,7 +125,7 @@
    "pre_edital": "sem cobertura",
    "pncp_visto_em": null,
    "querido_diario": false,
-   "abertos": 1,
+   "abertos": 0,
    "futuros": 0
   },
   {
@@ -144,7 +145,7 @@
    "regiao": "Campinas e Piracicaba (DDD 19)",
    "populacao": 69859,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 0
@@ -155,7 +156,7 @@
    "regiao": "Ribeirão Preto, Araraquara e Franca (DDD 16)",
    "populacao": 33663,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 0
@@ -188,7 +189,7 @@
    "regiao": "Presidente Prudente e Araçatuba (DDD 18)",
    "populacao": 61761,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 0,
    "futuros": 2
@@ -199,7 +200,7 @@
    "regiao": "Sorocaba e Itapetininga (DDD 15)",
    "populacao": 24628,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -223,7 +224,7 @@
    "pre_edital": "sem cobertura",
    "pncp_visto_em": null,
    "querido_diario": false,
-   "abertos": 0,
+   "abertos": 1,
    "futuros": 0
   },
   {
@@ -232,7 +233,7 @@
    "regiao": "Vale do Paraíba e Litoral Norte (DDD 12)",
    "populacao": 33067,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 0,
    "futuros": 1
@@ -243,7 +244,7 @@
    "regiao": "São José do Rio Preto e Barretos (DDD 17)",
    "populacao": 4101,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -265,7 +266,7 @@
    "regiao": "Ribeirão Preto, Araraquara e Franca (DDD 16)",
    "populacao": 5543,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 0
@@ -276,7 +277,7 @@
    "regiao": "Bauru, Marília e Botucatu (DDD 14)",
    "populacao": 7099,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 0
@@ -286,7 +287,7 @@
    "nome": "Arapeí",
    "regiao": "Vale do Paraíba e Litoral Norte (DDD 12)",
    "populacao": 2350,
-   "pre_edital": "sem cobertura",
+   "pre_edital": "Querido Diário",
    "pncp_visto_em": null,
    "querido_diario": true,
    "abertos": 0,
@@ -298,7 +299,7 @@
    "regiao": "Ribeirão Preto, Araraquara e Franca (DDD 16)",
    "populacao": 254508,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 1,
    "futuros": 1
@@ -309,9 +310,9 @@
    "regiao": "Campinas e Piracicaba (DDD 19)",
    "populacao": 136113,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
-   "abertos": 0,
+   "abertos": 1,
    "futuros": 0
   },
   {
@@ -331,9 +332,9 @@
    "regiao": "Presidente Prudente e Araçatuba (DDD 18)",
    "populacao": 208987,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
-   "abertos": 2,
+   "abertos": 1,
    "futuros": 0
   },
   {
@@ -342,7 +343,7 @@
    "regiao": "Sorocaba e Itapetininga (DDD 15)",
    "populacao": 33989,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -364,10 +365,10 @@
    "regiao": "Bauru, Marília e Botucatu (DDD 14)",
    "populacao": 8299,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2024-03-25",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
-   "futuros": 0
+   "futuros": 1
   },
   {
    "codigo_ibge": "3503505",
@@ -419,7 +420,7 @@
    "regiao": "Grande São Paulo, Jundiaí e Bragança (DDD 11)",
    "populacao": 90644,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 0
@@ -441,7 +442,7 @@
    "regiao": "Presidente Prudente e Araçatuba (DDD 18)",
    "populacao": 105051,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -452,7 +453,7 @@
    "regiao": "Grande São Paulo, Jundiaí e Bragança (DDD 11)",
    "populacao": 168162,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 0
@@ -463,7 +464,7 @@
    "regiao": "São José do Rio Preto e Barretos (DDD 17)",
    "populacao": 13841,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 1,
    "futuros": 0
@@ -473,7 +474,7 @@
    "nome": "Avanhandava",
    "regiao": "Presidente Prudente e Araçatuba (DDD 18)",
    "populacao": 11435,
-   "pre_edital": "sem cobertura",
+   "pre_edital": "Querido Diário",
    "pncp_visto_em": null,
    "querido_diario": true,
    "abertos": 0,
@@ -485,7 +486,7 @@
    "regiao": "Bauru, Marília e Botucatu (DDD 14)",
    "populacao": 96764,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 0,
    "futuros": 0
@@ -539,7 +540,7 @@
    "nome": "Barbosa",
    "regiao": "Presidente Prudente e Araçatuba (DDD 18)",
    "populacao": 5598,
-   "pre_edital": "sem cobertura",
+   "pre_edital": "Querido Diário",
    "pncp_visto_em": null,
    "querido_diario": true,
    "abertos": 0,
@@ -551,7 +552,7 @@
    "regiao": "Bauru, Marília e Botucatu (DDD 14)",
    "populacao": 32406,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 2
@@ -562,7 +563,7 @@
    "regiao": "Bauru, Marília e Botucatu (DDD 14)",
    "populacao": 35102,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -595,7 +596,7 @@
    "regiao": "São José do Rio Preto e Barretos (DDD 17)",
    "populacao": 127276,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 0
@@ -606,7 +607,7 @@
    "regiao": "Ribeirão Preto, Araraquara e Franca (DDD 16)",
    "populacao": 33414,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 1,
    "futuros": 1
@@ -617,7 +618,7 @@
    "regiao": "Grande São Paulo, Jundiaí e Bragança (DDD 11)",
    "populacao": 336015,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 0,
    "futuros": 1
@@ -628,7 +629,7 @@
    "regiao": "Sorocaba e Itapetininga (DDD 15)",
    "populacao": 3644,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 0,
    "futuros": 1
@@ -639,7 +640,7 @@
    "regiao": "Bauru, Marília e Botucatu (DDD 14)",
    "populacao": 21968,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 0
@@ -661,9 +662,9 @@
    "regiao": "Bauru, Marília e Botucatu (DDD 14)",
    "populacao": 394028,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
-   "abertos": 8,
+   "abertos": 5,
    "futuros": 0
   },
   {
@@ -705,7 +706,7 @@
    "regiao": "Baixada Santista e Vale do Ribeira (DDD 13)",
    "populacao": 67941,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 2
@@ -716,7 +717,7 @@
    "regiao": "Presidente Prudente e Araçatuba (DDD 18)",
    "populacao": 7473,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 0
@@ -727,7 +728,7 @@
    "regiao": "Presidente Prudente e Araçatuba (DDD 18)",
    "populacao": 123655,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 1,
    "futuros": 0
@@ -771,7 +772,7 @@
    "regiao": "Bauru, Marília e Botucatu (DDD 14)",
    "populacao": 10735,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 2
@@ -793,7 +794,7 @@
    "regiao": "Grande São Paulo, Jundiaí e Bragança (DDD 11)",
    "populacao": 22648,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 3
@@ -826,7 +827,7 @@
    "regiao": "Ribeirão Preto, Araraquara e Franca (DDD 16)",
    "populacao": 14396,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -848,7 +849,7 @@
    "regiao": "Presidente Prudente e Araçatuba (DDD 18)",
    "populacao": 935,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -859,9 +860,9 @@
    "regiao": "Bauru, Marília e Botucatu (DDD 14)",
    "populacao": 151600,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
-   "abertos": 13,
+   "abertos": 12,
    "futuros": 1
   },
   {
@@ -881,7 +882,7 @@
    "regiao": "Presidente Prudente e Araçatuba (DDD 18)",
    "populacao": 5487,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -891,7 +892,7 @@
    "nome": "Brejo Alegre",
    "regiao": "Presidente Prudente e Araçatuba (DDD 18)",
    "populacao": 2605,
-   "pre_edital": "sem cobertura",
+   "pre_edital": "Querido Diário",
    "pncp_visto_em": null,
    "querido_diario": true,
    "abertos": 0,
@@ -903,7 +904,7 @@
    "regiao": "Ribeirão Preto, Araraquara e Franca (DDD 16)",
    "populacao": 26446,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -914,7 +915,7 @@
    "regiao": "Bauru, Marília e Botucatu (DDD 14)",
    "populacao": 24571,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 1,
    "futuros": 1
@@ -1013,7 +1014,7 @@
    "regiao": "Bauru, Marília e Botucatu (DDD 14)",
    "populacao": 16908,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -1057,7 +1058,7 @@
    "regiao": "Grande São Paulo, Jundiaí e Bragança (DDD 11)",
    "populacao": 99249,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 2
@@ -1068,7 +1069,7 @@
    "regiao": "Baixada Santista e Vale do Ribeira (DDD 13)",
    "populacao": 29267,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 0
@@ -1112,9 +1113,9 @@
    "regiao": "Campinas e Piracicaba (DDD 19)",
    "populacao": 1189761,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
-   "abertos": 4,
+   "abertos": 5,
    "futuros": 2
   },
   {
@@ -1123,7 +1124,7 @@
    "regiao": "Grande São Paulo, Jundiaí e Bragança (DDD 11)",
    "populacao": 79890,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 0,
    "futuros": 0
@@ -1147,7 +1148,7 @@
    "pre_edital": "PNCP (obrigatório)",
    "pncp_visto_em": "2026-07-07",
    "querido_diario": false,
-   "abertos": 2,
+   "abertos": 1,
    "futuros": 0
   },
   {
@@ -1189,10 +1190,10 @@
    "regiao": "Sorocaba e Itapetininga (DDD 15)",
    "populacao": 23939,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
-   "abertos": 0,
-   "futuros": 1
+   "abertos": 2,
+   "futuros": 0
   },
   {
    "codigo_ibge": "3510401",
@@ -1200,7 +1201,7 @@
    "regiao": "Campinas e Piracicaba (DDD 19)",
    "populacao": 51415,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 0
@@ -1211,7 +1212,7 @@
    "regiao": "Sorocaba e Itapetininga (DDD 15)",
    "populacao": 47415,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -1222,7 +1223,7 @@
    "regiao": "Vale do Paraíba e Litoral Norte (DDD 12)",
    "populacao": 143291,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -1233,7 +1234,7 @@
    "regiao": "Grande São Paulo, Jundiaí e Bragança (DDD 11)",
    "populacao": 398772,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -1277,7 +1278,7 @@
    "regiao": "São José do Rio Preto e Barretos (DDD 17)",
    "populacao": 119368,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 0,
    "futuros": 0
@@ -1299,7 +1300,7 @@
    "regiao": "Vale do Paraíba e Litoral Norte (DDD 12)",
    "populacao": 100422,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 0,
    "futuros": 0
@@ -1321,10 +1322,10 @@
    "regiao": "Bauru, Marília e Botucatu (DDD 14)",
    "populacao": 22329,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
-   "abertos": 0,
-   "futuros": 1
+   "abertos": 1,
+   "futuros": 0
   },
   {
    "codigo_ibge": "3511508",
@@ -1354,7 +1355,7 @@
    "regiao": "Campinas e Piracicaba (DDD 19)",
    "populacao": 15827,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 2,
    "futuros": 5
@@ -1376,7 +1377,7 @@
    "regiao": "Presidente Prudente e Araçatuba (DDD 18)",
    "populacao": 7082,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 0
@@ -1387,10 +1388,10 @@
    "regiao": "São José do Rio Preto e Barretos (DDD 17)",
    "populacao": 18914,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
-   "abertos": 0,
-   "futuros": 2
+   "abertos": 1,
+   "futuros": 0
   },
   {
    "codigo_ibge": "3512100",
@@ -1398,7 +1399,7 @@
    "regiao": "São José do Rio Preto e Barretos (DDD 17)",
    "populacao": 6822,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -1409,7 +1410,7 @@
    "regiao": "Campinas e Piracicaba (DDD 19)",
    "populacao": 29220,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 0
@@ -1488,7 +1489,7 @@
    "pre_edital": "PNCP (obrigatório)",
    "pncp_visto_em": null,
    "querido_diario": false,
-   "abertos": 1,
+   "abertos": 0,
    "futuros": 0
   },
   {
@@ -1497,7 +1498,7 @@
    "regiao": "Grande São Paulo, Jundiaí e Bragança (DDD 11)",
    "populacao": 291704,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 0
@@ -1552,7 +1553,7 @@
    "regiao": "Baixada Santista e Vale do Ribeira (DDD 13)",
    "populacao": 114681,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 1,
    "futuros": 0
@@ -1563,7 +1564,7 @@
    "regiao": "Vale do Paraíba e Litoral Norte (DDD 12)",
    "populacao": 22467,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 0,
    "futuros": 2
@@ -1585,7 +1586,7 @@
    "regiao": "Presidente Prudente e Araçatuba (DDD 18)",
    "populacao": 30144,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 2
@@ -1618,7 +1619,7 @@
    "regiao": "Grande São Paulo, Jundiaí e Bragança (DDD 11)",
    "populacao": 403802,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -1628,7 +1629,7 @@
    "nome": "Dirce Reis",
    "regiao": "São José do Rio Preto e Barretos (DDD 17)",
    "populacao": 1637,
-   "pre_edital": "sem cobertura",
+   "pre_edital": "Querido Diário",
    "pncp_visto_em": null,
    "querido_diario": true,
    "abertos": 0,
@@ -1640,7 +1641,7 @@
    "regiao": "Campinas e Piracicaba (DDD 19)",
    "populacao": 11296,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 2,
    "futuros": 0
@@ -1662,7 +1663,7 @@
    "regiao": "Bauru, Marília e Botucatu (DDD 14)",
    "populacao": 24839,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -1695,9 +1696,9 @@
    "regiao": "Presidente Prudente e Araçatuba (DDD 18)",
    "populacao": 46800,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
-   "abertos": 2,
+   "abertos": 1,
    "futuros": 1
   },
   {
@@ -1717,7 +1718,7 @@
    "regiao": "Ribeirão Preto, Araraquara e Franca (DDD 16)",
    "populacao": 9804,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 0
@@ -1741,7 +1742,7 @@
    "pre_edital": "PNCP (já publicou)",
    "pncp_visto_em": "2026-07-16",
    "querido_diario": true,
-   "abertos": 1,
+   "abertos": 0,
    "futuros": 0
   },
   {
@@ -1750,7 +1751,7 @@
    "regiao": "Campinas e Piracicaba (DDD 19)",
    "populacao": 18226,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -1783,7 +1784,7 @@
    "regiao": "Grande São Paulo, Jundiaí e Bragança (DDD 11)",
    "populacao": 260113,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 0
@@ -1796,7 +1797,7 @@
    "pre_edital": "PNCP (obrigatório)",
    "pncp_visto_em": "2025-09-27",
    "querido_diario": false,
-   "abertos": 0,
+   "abertos": 1,
    "futuros": 0
   },
   {
@@ -1882,7 +1883,7 @@
    "regiao": "Presidente Prudente e Araçatuba (DDD 18)",
    "populacao": 7833,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 0
@@ -1906,7 +1907,7 @@
    "pre_edital": "sem cobertura",
    "pncp_visto_em": null,
    "querido_diario": false,
-   "abertos": 0,
+   "abertos": 1,
    "futuros": 0
   },
   {
@@ -1937,7 +1938,7 @@
    "regiao": "Grande São Paulo, Jundiaí e Bragança (DDD 11)",
    "populacao": 186816,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -1959,7 +1960,7 @@
    "regiao": "São José do Rio Preto e Barretos (DDD 17)",
    "populacao": 2739,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 0,
    "futuros": 0
@@ -2003,7 +2004,7 @@
    "regiao": "Grande São Paulo, Jundiaí e Bragança (DDD 11)",
    "populacao": 171806,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 0
@@ -2036,7 +2037,7 @@
    "regiao": "Bauru, Marília e Botucatu (DDD 14)",
    "populacao": 43051,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 4
@@ -2058,7 +2059,7 @@
    "regiao": "Ribeirão Preto, Araraquara e Franca (DDD 16)",
    "populacao": 4815,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -2068,7 +2069,7 @@
    "nome": "General Salgado",
    "regiao": "São José do Rio Preto e Barretos (DDD 17)",
    "populacao": 10426,
-   "pre_edital": "sem cobertura",
+   "pre_edital": "Querido Diário",
    "pncp_visto_em": null,
    "querido_diario": true,
    "abertos": 0,
@@ -2090,7 +2091,7 @@
    "nome": "Glicério",
    "regiao": "Presidente Prudente e Araçatuba (DDD 18)",
    "populacao": 4145,
-   "pre_edital": "sem cobertura",
+   "pre_edital": "Querido Diário",
    "pncp_visto_em": null,
    "querido_diario": true,
    "abertos": 0,
@@ -2102,7 +2103,7 @@
    "regiao": "Bauru, Marília e Botucatu (DDD 14)",
    "populacao": 5611,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -2146,7 +2147,7 @@
    "regiao": "São José do Rio Preto e Barretos (DDD 17)",
    "populacao": 10566,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -2190,7 +2191,7 @@
    "regiao": "Grande São Paulo, Jundiaí e Bragança (DDD 11)",
    "populacao": 32785,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -2201,7 +2202,7 @@
    "regiao": "Vale do Paraíba e Litoral Norte (DDD 12)",
    "populacao": 122100,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 2,
    "futuros": 0
@@ -2211,7 +2212,7 @@
    "nome": "Guaraçaí",
    "regiao": "Presidente Prudente e Araçatuba (DDD 18)",
    "populacao": 7423,
-   "pre_edital": "sem cobertura",
+   "pre_edital": "Querido Diário",
    "pncp_visto_em": null,
    "querido_diario": true,
    "abertos": 0,
@@ -2245,7 +2246,7 @@
    "regiao": "Baixada Santista e Vale do Ribeira (DDD 13)",
    "populacao": 294780,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 1,
    "futuros": 0
@@ -2256,9 +2257,9 @@
    "regiao": "Grande São Paulo, Jundiaí e Bragança (DDD 11)",
    "populacao": 1351284,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
-   "abertos": 1,
+   "abertos": 2,
    "futuros": 1
   },
   {
@@ -2322,7 +2323,7 @@
    "regiao": "Bauru, Marília e Botucatu (DDD 14)",
    "populacao": 9329,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 0
@@ -2333,7 +2334,7 @@
    "regiao": "Campinas e Piracicaba (DDD 19)",
    "populacao": 15832,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -2344,7 +2345,7 @@
    "regiao": "Campinas e Piracicaba (DDD 19)",
    "populacao": 250195,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -2355,7 +2356,7 @@
    "regiao": "Bauru, Marília e Botucatu (DDD 14)",
    "populacao": 10661,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 4
@@ -2377,7 +2378,7 @@
    "regiao": "Bauru, Marília e Botucatu (DDD 14)",
    "populacao": 8362,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -2421,7 +2422,7 @@
    "regiao": "Ribeirão Preto, Araraquara e Franca (DDD 16)",
    "populacao": 62353,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 0,
    "futuros": 2
@@ -2432,7 +2433,7 @@
    "regiao": "Sorocaba e Itapetininga (DDD 15)",
    "populacao": 77936,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 2
@@ -2454,7 +2455,7 @@
    "regiao": "Presidente Prudente e Araçatuba (DDD 18)",
    "populacao": 7739,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 1,
    "futuros": 0
@@ -2487,10 +2488,10 @@
    "regiao": "Bauru, Marília e Botucatu (DDD 14)",
    "populacao": 23414,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
-   "abertos": 1,
-   "futuros": 0
+   "abertos": 0,
+   "futuros": 3
   },
   {
    "codigo_ibge": "3520301",
@@ -2498,7 +2499,7 @@
    "regiao": "Baixada Santista e Vale do Ribeira (DDD 13)",
    "populacao": 29900,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -2522,7 +2523,7 @@
    "pre_edital": "PNCP (obrigatório)",
    "pncp_visto_em": "2025-04-04",
    "querido_diario": false,
-   "abertos": 2,
+   "abertos": 1,
    "futuros": 0
   },
   {
@@ -2531,7 +2532,7 @@
    "regiao": "Vale do Paraíba e Litoral Norte (DDD 12)",
    "populacao": 36766,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -2575,7 +2576,7 @@
    "regiao": "Presidente Prudente e Araçatuba (DDD 18)",
    "populacao": 3670,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 1,
    "futuros": 0
@@ -2586,7 +2587,7 @@
    "regiao": "Bauru, Marília e Botucatu (DDD 14)",
    "populacao": 13936,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -2597,7 +2598,7 @@
    "regiao": "Sorocaba e Itapetininga (DDD 15)",
    "populacao": 38527,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 3
@@ -2641,7 +2642,7 @@
    "regiao": "Ribeirão Preto, Araraquara e Franca (DDD 16)",
    "populacao": 14711,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -2652,7 +2653,7 @@
    "regiao": "Campinas e Piracicaba (DDD 19)",
    "populacao": 22559,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 0,
    "futuros": 0
@@ -2696,7 +2697,7 @@
    "regiao": "São José do Rio Preto e Barretos (DDD 17)",
    "populacao": 17576,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 0
@@ -2718,7 +2719,7 @@
    "regiao": "Baixada Santista e Vale do Ribeira (DDD 13)",
    "populacao": 119274,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -2773,7 +2774,7 @@
    "regiao": "Grande São Paulo, Jundiaí e Bragança (DDD 11)",
    "populacao": 243967,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 0,
    "futuros": 1
@@ -2794,7 +2795,7 @@
    "nome": "Itapirapuã Paulista",
    "regiao": "Sorocaba e Itapetininga (DDD 15)",
    "populacao": 4433,
-   "pre_edital": "sem cobertura",
+   "pre_edital": "Querido Diário",
    "pncp_visto_em": null,
    "querido_diario": true,
    "abertos": 0,
@@ -2827,7 +2828,7 @@
    "nome": "Itapuí",
    "regiao": "Bauru, Marília e Botucatu (DDD 14)",
    "populacao": 14080,
-   "pre_edital": "sem cobertura",
+   "pre_edital": "Querido Diário",
    "pncp_visto_em": null,
    "querido_diario": true,
    "abertos": 0,
@@ -2850,7 +2851,7 @@
    "regiao": "Sorocaba e Itapetininga (DDD 15)",
    "populacao": 45111,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 1,
    "futuros": 2
@@ -2861,7 +2862,7 @@
    "regiao": "Baixada Santista e Vale do Ribeira (DDD 13)",
    "populacao": 15917,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 0,
    "futuros": 1
@@ -2883,7 +2884,7 @@
    "regiao": "Bauru, Marília e Botucatu (DDD 14)",
    "populacao": 19493,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -2905,7 +2906,7 @@
    "regiao": "Campinas e Piracicaba (DDD 19)",
    "populacao": 16473,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -2926,7 +2927,7 @@
    "nome": "Itobi",
    "regiao": "Campinas e Piracicaba (DDD 19)",
    "populacao": 8242,
-   "pre_edital": "sem cobertura",
+   "pre_edital": "Querido Diário",
    "pncp_visto_em": null,
    "querido_diario": true,
    "abertos": 0,
@@ -2938,9 +2939,9 @@
    "regiao": "Grande São Paulo, Jundiaí e Bragança (DDD 11)",
    "populacao": 175483,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
-   "abertos": 2,
+   "abertos": 1,
    "futuros": 0
   },
   {
@@ -2949,7 +2950,7 @@
    "regiao": "Grande São Paulo, Jundiaí e Bragança (DDD 11)",
    "populacao": 75776,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 2,
    "futuros": 1
@@ -2960,7 +2961,7 @@
    "regiao": "Ribeirão Preto, Araraquara e Franca (DDD 16)",
    "populacao": 38379,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 0
@@ -2971,7 +2972,7 @@
    "regiao": "Ribeirão Preto, Araraquara e Franca (DDD 16)",
    "populacao": 40429,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 0,
    "futuros": 3
@@ -2995,7 +2996,7 @@
    "pre_edital": "PNCP (obrigatório)",
    "pncp_visto_em": "2024-03-15",
    "querido_diario": true,
-   "abertos": 2,
+   "abertos": 1,
    "futuros": 0
   },
   {
@@ -3004,7 +3005,7 @@
    "regiao": "Vale do Paraíba e Litoral Norte (DDD 12)",
    "populacao": 251848,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 2
@@ -3070,7 +3071,7 @@
    "regiao": "Grande São Paulo, Jundiaí e Bragança (DDD 11)",
    "populacao": 121848,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 1,
    "futuros": 0
@@ -3081,7 +3082,7 @@
    "regiao": "Ribeirão Preto, Araraquara e Franca (DDD 16)",
    "populacao": 47354,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -3092,7 +3093,7 @@
    "regiao": "Grande São Paulo, Jundiaí e Bragança (DDD 11)",
    "populacao": 40433,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 3
@@ -3114,7 +3115,7 @@
    "regiao": "Ribeirão Preto, Araraquara e Franca (DDD 16)",
    "populacao": 4021,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 0
@@ -3158,7 +3159,7 @@
    "regiao": "Sorocaba e Itapetininga (DDD 15)",
    "populacao": 3139,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 2
@@ -3169,7 +3170,7 @@
    "regiao": "Grande São Paulo, Jundiaí e Bragança (DDD 11)",
    "populacao": 465277,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 1,
    "futuros": 2
@@ -3180,10 +3181,10 @@
    "regiao": "Presidente Prudente e Araçatuba (DDD 18)",
    "populacao": 20991,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 0,
-   "futuros": 3
+   "futuros": 1
   },
   {
    "codigo_ibge": "3526209",
@@ -3191,7 +3192,7 @@
    "regiao": "Grande São Paulo, Jundiaí e Bragança (DDD 11)",
    "populacao": 27929,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -3202,7 +3203,7 @@
    "regiao": "Baixada Santista e Vale do Ribeira (DDD 13)",
    "populacao": 17121,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -3223,7 +3224,7 @@
    "nome": "Lagoinha",
    "regiao": "Vale do Paraíba e Litoral Norte (DDD 12)",
    "populacao": 5191,
-   "pre_edital": "sem cobertura",
+   "pre_edital": "Querido Diário",
    "pncp_visto_em": null,
    "querido_diario": true,
    "abertos": 0,
@@ -3256,7 +3257,7 @@
    "nome": "Lavínia",
    "regiao": "Presidente Prudente e Araçatuba (DDD 18)",
    "populacao": 9967,
-   "pre_edital": "sem cobertura",
+   "pre_edital": "Querido Diário",
    "pncp_visto_em": null,
    "querido_diario": true,
    "abertos": 0,
@@ -3268,7 +3269,7 @@
    "regiao": "Campinas e Piracicaba (DDD 19)",
    "populacao": 101734,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 2
@@ -3279,7 +3280,7 @@
    "regiao": "Bauru, Marília e Botucatu (DDD 14)",
    "populacao": 68724,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 2
@@ -3290,7 +3291,7 @@
    "regiao": "Campinas e Piracicaba (DDD 19)",
    "populacao": 301780,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -3301,7 +3302,7 @@
    "regiao": "Campinas e Piracicaba (DDD 19)",
    "populacao": 7167,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -3312,7 +3313,7 @@
    "regiao": "Bauru, Marília e Botucatu (DDD 14)",
    "populacao": 76946,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 0
@@ -3323,7 +3324,7 @@
    "regiao": "Vale do Paraíba e Litoral Norte (DDD 12)",
    "populacao": 87551,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 0
@@ -3378,10 +3379,10 @@
    "regiao": "Presidente Prudente e Araçatuba (DDD 18)",
    "populacao": 4730,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 0,
-   "futuros": 3
+   "futuros": 4
   },
   {
    "codigo_ibge": "3527801",
@@ -3389,7 +3390,7 @@
    "regiao": "Bauru, Marília e Botucatu (DDD 14)",
    "populacao": 3993,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -3402,7 +3403,7 @@
    "pre_edital": "sem cobertura",
    "pncp_visto_em": null,
    "querido_diario": false,
-   "abertos": 1,
+   "abertos": 0,
    "futuros": 0
   },
   {
@@ -3421,7 +3422,7 @@
    "nome": "Macatuba",
    "regiao": "Bauru, Marília e Botucatu (DDD 14)",
    "populacao": 17157,
-   "pre_edital": "sem cobertura",
+   "pre_edital": "Querido Diário",
    "pncp_visto_em": null,
    "querido_diario": true,
    "abertos": 0,
@@ -3466,7 +3467,7 @@
    "regiao": "Grande São Paulo, Jundiaí e Bragança (DDD 11)",
    "populacao": 52092,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -3554,7 +3555,7 @@
    "regiao": "Presidente Prudente e Araçatuba (DDD 18)",
    "populacao": 25260,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 2
@@ -3567,7 +3568,7 @@
    "pre_edital": "PNCP (obrigatório)",
    "pncp_visto_em": "2024-11-08",
    "querido_diario": true,
-   "abertos": 2,
+   "abertos": 3,
    "futuros": 0
   },
   {
@@ -3587,7 +3588,7 @@
    "regiao": "Grande São Paulo, Jundiaí e Bragança (DDD 11)",
    "populacao": 429064,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -3609,7 +3610,7 @@
    "regiao": "São José do Rio Preto e Barretos (DDD 17)",
    "populacao": 4743,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -3620,7 +3621,7 @@
    "regiao": "São José do Rio Preto e Barretos (DDD 17)",
    "populacao": 1992,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 1,
    "futuros": 0
@@ -3652,7 +3653,7 @@
    "nome": "Mira Estrela",
    "regiao": "São José do Rio Preto e Barretos (DDD 17)",
    "populacao": 3218,
-   "pre_edital": "sem cobertura",
+   "pre_edital": "Querido Diário",
    "pncp_visto_em": null,
    "querido_diario": true,
    "abertos": 0,
@@ -3664,7 +3665,7 @@
    "regiao": "Baixada Santista e Vale do Ribeira (DDD 13)",
    "populacao": 18549,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 2
@@ -3686,7 +3687,7 @@
    "regiao": "Presidente Prudente e Araçatuba (DDD 18)",
    "populacao": 15997,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 1,
    "futuros": 0
@@ -3733,7 +3734,7 @@
    "pncp_visto_em": "2026-12-10",
    "querido_diario": true,
    "abertos": 0,
-   "futuros": 0
+   "futuros": 1
   },
   {
    "codigo_ibge": "3530805",
@@ -3741,7 +3742,7 @@
    "regiao": "Campinas e Piracicaba (DDD 19)",
    "populacao": 95929,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -3796,7 +3797,7 @@
    "regiao": "Ribeirão Preto, Araraquara e Franca (DDD 16)",
    "populacao": 48787,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 0,
    "futuros": 0
@@ -3810,7 +3811,7 @@
    "pncp_visto_em": "2026-12-10",
    "querido_diario": false,
    "abertos": 0,
-   "futuros": 1
+   "futuros": 0
   },
   {
    "codigo_ibge": "3531506",
@@ -3850,7 +3851,7 @@
    "nome": "Monteiro Lobato",
    "regiao": "Vale do Paraíba e Litoral Norte (DDD 12)",
    "populacao": 4206,
-   "pre_edital": "sem cobertura",
+   "pre_edital": "Querido Diário",
    "pncp_visto_em": null,
    "querido_diario": true,
    "abertos": 0,
@@ -3873,7 +3874,7 @@
    "regiao": "Ribeirão Preto, Araraquara e Franca (DDD 16)",
    "populacao": 28485,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -3917,7 +3918,7 @@
    "regiao": "Presidente Prudente e Araçatuba (DDD 18)",
    "populacao": 2696,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 0
@@ -3941,7 +3942,7 @@
    "pre_edital": "sem cobertura",
    "pncp_visto_em": null,
    "querido_diario": false,
-   "abertos": 0,
+   "abertos": 1,
    "futuros": 0
   },
   {
@@ -3950,7 +3951,7 @@
    "regiao": "Grande São Paulo, Jundiaí e Bragança (DDD 11)",
    "populacao": 18729,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -3971,7 +3972,7 @@
    "nome": "Nhandeara",
    "regiao": "São José do Rio Preto e Barretos (DDD 17)",
    "populacao": 9888,
-   "pre_edital": "sem cobertura",
+   "pre_edital": "Querido Diário",
    "pncp_visto_em": null,
    "querido_diario": true,
    "abertos": 0,
@@ -4005,7 +4006,7 @@
    "regiao": "Sorocaba e Itapetininga (DDD 15)",
    "populacao": 8630,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -4026,7 +4027,7 @@
    "nome": "Nova Castilho",
    "regiao": "São José do Rio Preto e Barretos (DDD 17)",
    "populacao": 1070,
-   "pre_edital": "sem cobertura",
+   "pre_edital": "Querido Diário",
    "pncp_visto_em": null,
    "querido_diario": true,
    "abertos": 0,
@@ -4081,7 +4082,7 @@
    "nome": "Nova Luzitânia",
    "regiao": "São José do Rio Preto e Barretos (DDD 17)",
    "populacao": 2799,
-   "pre_edital": "sem cobertura",
+   "pre_edital": "Querido Diário",
    "pncp_visto_em": null,
    "querido_diario": true,
    "abertos": 0,
@@ -4093,7 +4094,7 @@
    "regiao": "Campinas e Piracicaba (DDD 19)",
    "populacao": 64924,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -4148,7 +4149,7 @@
    "regiao": "São José do Rio Preto e Barretos (DDD 17)",
    "populacao": 57028,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -4181,10 +4182,10 @@
    "regiao": "São José do Rio Preto e Barretos (DDD 17)",
    "populacao": 6167,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
-   "futuros": 2
+   "futuros": 1
   },
   {
    "codigo_ibge": "3534302",
@@ -4192,7 +4193,7 @@
    "regiao": "Ribeirão Preto, Araraquara e Franca (DDD 16)",
    "populacao": 39099,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 0
@@ -4205,7 +4206,7 @@
    "pre_edital": "PNCP (obrigatório)",
    "pncp_visto_em": "2026-12-10",
    "querido_diario": true,
-   "abertos": 3,
+   "abertos": 2,
    "futuros": 2
   },
   {
@@ -4236,9 +4237,9 @@
    "regiao": "Bauru, Marília e Botucatu (DDD 14)",
    "populacao": 106941,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
-   "abertos": 1,
+   "abertos": 0,
    "futuros": 2
   },
   {
@@ -4247,7 +4248,7 @@
    "regiao": "Presidente Prudente e Araçatuba (DDD 18)",
    "populacao": 7899,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 1,
    "futuros": 0
@@ -4313,7 +4314,7 @@
    "regiao": "Presidente Prudente e Araçatuba (DDD 18)",
    "populacao": 19666,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 0,
    "futuros": 1
@@ -4335,7 +4336,7 @@
    "regiao": "Presidente Prudente e Araçatuba (DDD 18)",
    "populacao": 42014,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -4346,7 +4347,7 @@
    "regiao": "Vale do Paraíba e Litoral Norte (DDD 12)",
    "populacao": 17968,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -4357,7 +4358,7 @@
    "regiao": "Bauru, Marília e Botucatu (DDD 14)",
    "populacao": 19901,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 0
@@ -4379,7 +4380,7 @@
    "regiao": "Presidente Prudente e Araçatuba (DDD 18)",
    "populacao": 10712,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 0
@@ -4392,7 +4393,7 @@
    "pre_edital": "sem cobertura",
    "pncp_visto_em": null,
    "querido_diario": false,
-   "abertos": 0,
+   "abertos": 1,
    "futuros": 0
   },
   {
@@ -4412,7 +4413,7 @@
    "regiao": "Baixada Santista e Vale do Ribeira (DDD 13)",
    "populacao": 19627,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 0
@@ -4422,7 +4423,7 @@
    "nome": "Parisi",
    "regiao": "São José do Rio Preto e Barretos (DDD 17)",
    "populacao": 3056,
-   "pre_edital": "sem cobertura",
+   "pre_edital": "Querido Diário",
    "pncp_visto_em": null,
    "querido_diario": true,
    "abertos": 0,
@@ -4434,7 +4435,7 @@
    "regiao": "Ribeirão Preto, Araraquara e Franca (DDD 16)",
    "populacao": 14934,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 0,
    "futuros": 1
@@ -4467,10 +4468,10 @@
    "regiao": "São José do Rio Preto e Barretos (DDD 17)",
    "populacao": 7354,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
-   "futuros": 1
+   "futuros": 0
   },
   {
    "codigo_ibge": "3536505",
@@ -4478,7 +4479,7 @@
    "regiao": "Campinas e Piracicaba (DDD 19)",
    "populacao": 117554,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 0,
    "futuros": 1
@@ -4489,7 +4490,7 @@
    "regiao": "Bauru, Marília e Botucatu (DDD 14)",
    "populacao": 46439,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 1,
    "futuros": 0
@@ -4533,7 +4534,7 @@
    "regiao": "Campinas e Piracicaba (DDD 19)",
    "populacao": 44433,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 0
@@ -4566,10 +4567,10 @@
    "regiao": "Presidente Prudente e Araçatuba (DDD 18)",
    "populacao": 63523,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
-   "abertos": 0,
-   "futuros": 5
+   "abertos": 2,
+   "futuros": 4
   },
   {
    "codigo_ibge": "3537404",
@@ -4609,11 +4610,11 @@
    "nome": "Piacatu",
    "regiao": "Presidente Prudente e Araçatuba (DDD 18)",
    "populacao": 5638,
-   "pre_edital": "sem cobertura",
-   "pncp_visto_em": null,
+   "pre_edital": "PNCP (já publicou)",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 1,
-   "futuros": 0
+   "futuros": 1
   },
   {
    "codigo_ibge": "3537800",
@@ -4621,7 +4622,7 @@
    "regiao": "Sorocaba e Itapetininga (DDD 15)",
    "populacao": 54291,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 0,
    "futuros": 1
@@ -4632,7 +4633,7 @@
    "regiao": "Sorocaba e Itapetininga (DDD 15)",
    "populacao": 28496,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 2,
    "futuros": 0
@@ -4643,7 +4644,7 @@
    "regiao": "Vale do Paraíba e Litoral Norte (DDD 12)",
    "populacao": 173267,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 0
@@ -4654,7 +4655,7 @@
    "regiao": "São José do Rio Preto e Barretos (DDD 17)",
    "populacao": 14689,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 1,
    "futuros": 0
@@ -4687,7 +4688,7 @@
    "regiao": "Vale do Paraíba e Litoral Norte (DDD 12)",
    "populacao": 12468,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -4700,7 +4701,7 @@
    "pre_edital": "PNCP (obrigatório)",
    "pncp_visto_em": "2026-12-10",
    "querido_diario": false,
-   "abertos": 1,
+   "abertos": 0,
    "futuros": 0
   },
   {
@@ -4709,7 +4710,7 @@
    "regiao": "Campinas e Piracicaba (DDD 19)",
    "populacao": 442635,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 1,
    "futuros": 0
@@ -4720,7 +4721,7 @@
    "regiao": "Bauru, Marília e Botucatu (DDD 14)",
    "populacao": 30324,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -4731,9 +4732,9 @@
    "regiao": "Bauru, Marília e Botucatu (DDD 14)",
    "populacao": 22726,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
-   "abertos": 0,
+   "abertos": 1,
    "futuros": 1
   },
   {
@@ -4764,7 +4765,7 @@
    "regiao": "Presidente Prudente e Araçatuba (DDD 18)",
    "populacao": 26125,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -4807,7 +4808,7 @@
    "nome": "Planalto",
    "regiao": "Presidente Prudente e Araçatuba (DDD 18)",
    "populacao": 4449,
-   "pre_edital": "sem cobertura",
+   "pre_edital": "Querido Diário",
    "pncp_visto_em": null,
    "querido_diario": true,
    "abertos": 0,
@@ -4829,7 +4830,7 @@
    "nome": "Poloni",
    "regiao": "São José do Rio Preto e Barretos (DDD 17)",
    "populacao": 5708,
-   "pre_edital": "sem cobertura",
+   "pre_edital": "Querido Diário",
    "pncp_visto_em": null,
    "querido_diario": true,
    "abertos": 0,
@@ -4841,7 +4842,7 @@
    "regiao": "Bauru, Marília e Botucatu (DDD 14)",
    "populacao": 20528,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 0
@@ -4874,7 +4875,7 @@
    "regiao": "São José do Rio Preto e Barretos (DDD 17)",
    "populacao": 4199,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 0
@@ -4885,7 +4886,7 @@
    "regiao": "São José do Rio Preto e Barretos (DDD 17)",
    "populacao": 2407,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 0,
    "futuros": 1
@@ -4906,7 +4907,7 @@
    "nome": "Porangaba",
    "regiao": "Sorocaba e Itapetininga (DDD 15)",
    "populacao": 10915,
-   "pre_edital": "sem cobertura",
+   "pre_edital": "Querido Diário",
    "pncp_visto_em": null,
    "querido_diario": true,
    "abertos": 0,
@@ -4929,7 +4930,7 @@
    "regiao": "Campinas e Piracicaba (DDD 19)",
    "populacao": 54005,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 0
@@ -4940,7 +4941,7 @@
    "regiao": "Vale do Paraíba e Litoral Norte (DDD 12)",
    "populacao": 20831,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -4950,7 +4951,7 @@
    "nome": "Potirendaba",
    "regiao": "São José do Rio Preto e Barretos (DDD 17)",
    "populacao": 19189,
-   "pre_edital": "sem cobertura",
+   "pre_edital": "Querido Diário",
    "pncp_visto_em": null,
    "querido_diario": true,
    "abertos": 0,
@@ -4964,7 +4965,7 @@
    "pre_edital": "PNCP (obrigatório)",
    "pncp_visto_em": "2026-07-06",
    "querido_diario": false,
-   "abertos": 0,
+   "abertos": 1,
    "futuros": 0
   },
   {
@@ -4997,7 +4998,7 @@
    "pre_edital": "PNCP (obrigatório)",
    "pncp_visto_em": "2025-09-22",
    "querido_diario": false,
-   "abertos": 2,
+   "abertos": 1,
    "futuros": 0
   },
   {
@@ -5006,7 +5007,7 @@
    "regiao": "Bauru, Marília e Botucatu (DDD 14)",
    "populacao": 5280,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 0,
    "futuros": 1
@@ -5028,10 +5029,10 @@
    "regiao": "Presidente Prudente e Araçatuba (DDD 18)",
    "populacao": 14830,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
-   "futuros": 1
+   "futuros": 0
   },
   {
    "codigo_ibge": "3541307",
@@ -5039,7 +5040,7 @@
    "regiao": "Presidente Prudente e Araçatuba (DDD 18)",
    "populacao": 40267,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 0,
    "futuros": 1
@@ -5050,7 +5051,7 @@
    "regiao": "Presidente Prudente e Araçatuba (DDD 18)",
    "populacao": 235264,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 1,
    "futuros": 4
@@ -5083,7 +5084,7 @@
    "regiao": "Sorocaba e Itapetininga (DDD 15)",
    "populacao": 3482,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -5105,7 +5106,7 @@
    "regiao": "Bauru, Marília e Botucatu (DDD 14)",
    "populacao": 3380,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -5171,7 +5172,7 @@
    "regiao": "Presidente Prudente e Araçatuba (DDD 18)",
    "populacao": 20671,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 0
@@ -5193,9 +5194,9 @@
    "regiao": "Baixada Santista e Vale do Ribeira (DDD 13)",
    "populacao": 62101,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
-   "abertos": 0,
+   "abertos": 1,
    "futuros": 0
   },
   {
@@ -5259,7 +5260,7 @@
    "regiao": "Sorocaba e Itapetininga (DDD 15)",
    "populacao": 7572,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -5314,7 +5315,7 @@
    "regiao": "Ribeirão Preto, Araraquara e Franca (DDD 16)",
    "populacao": 4198,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -5336,7 +5337,7 @@
    "regiao": "Presidente Prudente e Araçatuba (DDD 18)",
    "populacao": 9314,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -5347,7 +5348,7 @@
    "regiao": "Campinas e Piracicaba (DDD 19)",
    "populacao": 210794,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 3,
    "futuros": 1
@@ -5369,7 +5370,7 @@
    "regiao": "Campinas e Piracicaba (DDD 19)",
    "populacao": 32386,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -5391,7 +5392,7 @@
    "regiao": "Sorocaba e Itapetininga (DDD 15)",
    "populacao": 5611,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 0
@@ -5413,7 +5414,7 @@
    "regiao": "Vale do Paraíba e Litoral Norte (DDD 12)",
    "populacao": 11174,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -5468,7 +5469,7 @@
    "regiao": "São José do Rio Preto e Barretos (DDD 17)",
    "populacao": 6675,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -5479,7 +5480,7 @@
    "regiao": "Ribeirão Preto, Araraquara e Franca (DDD 16)",
    "populacao": 11708,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -5490,7 +5491,7 @@
    "regiao": "Grande São Paulo, Jundiaí e Bragança (DDD 11)",
    "populacao": 15368,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -5523,7 +5524,7 @@
    "regiao": "Grande São Paulo, Jundiaí e Bragança (DDD 11)",
    "populacao": 141994,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 0,
    "futuros": 1
@@ -5536,7 +5537,7 @@
    "pre_edital": "sem cobertura",
    "pncp_visto_em": null,
    "querido_diario": false,
-   "abertos": 0,
+   "abertos": 1,
    "futuros": 0
   },
   {
@@ -5545,7 +5546,7 @@
    "regiao": "Sorocaba e Itapetininga (DDD 15)",
    "populacao": 45373,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -5589,10 +5590,10 @@
    "regiao": "Vale do Paraíba e Litoral Norte (DDD 12)",
    "populacao": 14226,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
-   "abertos": 1,
-   "futuros": 0
+   "abertos": 0,
+   "futuros": 2
   },
   {
    "codigo_ibge": "3545803",
@@ -5644,7 +5645,7 @@
    "regiao": "Campinas e Piracicaba (DDD 19)",
    "populacao": 29456,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -5665,7 +5666,7 @@
    "nome": "Santa Ernestina",
    "regiao": "Ribeirão Preto, Araraquara e Franca (DDD 16)",
    "populacao": 6291,
-   "pre_edital": "sem cobertura",
+   "pre_edital": "Querido Diário",
    "pncp_visto_em": null,
    "querido_diario": true,
    "abertos": 0,
@@ -5720,7 +5721,7 @@
    "nome": "Santa Maria da Serra",
    "regiao": "Campinas e Piracicaba (DDD 19)",
    "populacao": 5303,
-   "pre_edital": "sem cobertura",
+   "pre_edital": "Querido Diário",
    "pncp_visto_em": null,
    "querido_diario": true,
    "abertos": 0,
@@ -5732,7 +5733,7 @@
    "regiao": "Presidente Prudente e Araçatuba (DDD 18)",
    "populacao": 3020,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -5754,7 +5755,7 @@
    "regiao": "Campinas e Piracicaba (DDD 19)",
    "populacao": 24938,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 0
@@ -5765,7 +5766,7 @@
    "regiao": "Ribeirão Preto, Araraquara e Franca (DDD 16)",
    "populacao": 23697,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 3
@@ -5798,7 +5799,7 @@
    "regiao": "Grande São Paulo, Jundiaí e Bragança (DDD 11)",
    "populacao": 165193,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 2,
    "futuros": 0
@@ -5820,7 +5821,7 @@
    "regiao": "Grande São Paulo, Jundiaí e Bragança (DDD 11)",
    "populacao": 784290,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 0,
    "futuros": 0
@@ -5831,7 +5832,7 @@
    "regiao": "Ribeirão Preto, Araraquara e Franca (DDD 16)",
    "populacao": 6947,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -5930,7 +5931,7 @@
    "regiao": "Bauru, Marília e Botucatu (DDD 14)",
    "populacao": 3775,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 0,
    "futuros": 1
@@ -5940,7 +5941,7 @@
    "nome": "Sebastianópolis do Sul",
    "regiao": "São José do Rio Preto e Barretos (DDD 17)",
    "populacao": 3194,
-   "pre_edital": "sem cobertura",
+   "pre_edital": "Querido Diário",
    "pncp_visto_em": null,
    "querido_diario": true,
    "abertos": 0,
@@ -5985,10 +5986,10 @@
    "regiao": "Ribeirão Preto, Araraquara e Franca (DDD 16)",
    "populacao": 132692,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 1,
-   "futuros": 2
+   "futuros": 3
   },
   {
    "codigo_ibge": "3551801",
@@ -5996,7 +5997,7 @@
    "regiao": "Baixada Santista e Vale do Ribeira (DDD 13)",
    "populacao": 12895,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 1,
    "futuros": 0
@@ -6007,7 +6008,7 @@
    "regiao": "São José do Rio Preto e Barretos (DDD 17)",
    "populacao": 14666,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -6040,10 +6041,10 @@
    "regiao": "Sorocaba e Itapetininga (DDD 15)",
    "populacao": 766390,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 2,
-   "futuros": 2
+   "futuros": 1
   },
   {
    "codigo_ibge": "3552304",
@@ -6073,7 +6074,7 @@
    "regiao": "Grande São Paulo, Jundiaí e Bragança (DDD 11)",
    "populacao": 321600,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -6106,7 +6107,7 @@
    "regiao": "Grande São Paulo, Jundiaí e Bragança (DDD 11)",
    "populacao": 842558,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 0,
    "futuros": 3
@@ -6117,9 +6118,9 @@
    "regiao": "Grande São Paulo, Jundiaí e Bragança (DDD 11)",
    "populacao": 173216,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
-   "abertos": 4,
+   "abertos": 3,
    "futuros": 1
   },
   {
@@ -6128,9 +6129,9 @@
    "regiao": "Ribeirão Preto, Araraquara e Franca (DDD 16)",
    "populacao": 267441,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
-   "abertos": 2,
+   "abertos": 3,
    "futuros": 1
   },
   {
@@ -6139,7 +6140,7 @@
    "regiao": "São José do Rio Preto e Barretos (DDD 17)",
    "populacao": 2617,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 0
@@ -6150,7 +6151,7 @@
    "regiao": "Ribeirão Preto, Araraquara e Franca (DDD 16)",
    "populacao": 49948,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -6183,7 +6184,7 @@
    "regiao": "Campinas e Piracicaba (DDD 19)",
    "populacao": 53437,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 3
@@ -6196,7 +6197,7 @@
    "pre_edital": "PNCP (obrigatório)",
    "pncp_visto_em": "2026-11-23",
    "querido_diario": false,
-   "abertos": 1,
+   "abertos": 0,
    "futuros": 0
   },
   {
@@ -6205,9 +6206,9 @@
    "regiao": "Vale do Paraíba e Litoral Norte (DDD 12)",
    "populacao": 729153,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
-   "abertos": 2,
+   "abertos": 1,
    "futuros": 0
   },
   {
@@ -6216,7 +6217,7 @@
    "regiao": "Campinas e Piracicaba (DDD 19)",
    "populacao": 96365,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 1,
    "futuros": 2
@@ -6227,10 +6228,10 @@
    "regiao": "São José do Rio Preto e Barretos (DDD 17)",
    "populacao": 2623,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
-   "futuros": 2
+   "futuros": 1
   },
   {
    "codigo_ibge": "3549250",
@@ -6271,7 +6272,7 @@
    "regiao": "Vale do Paraíba e Litoral Norte (DDD 12)",
    "populacao": 10485,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -6282,7 +6283,7 @@
    "regiao": "Bauru, Marília e Botucatu (DDD 14)",
    "populacao": 38099,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 0,
    "futuros": 3
@@ -6293,7 +6294,7 @@
    "regiao": "Sorocaba e Itapetininga (DDD 15)",
    "populacao": 32943,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 1,
    "futuros": 0
@@ -6304,9 +6305,9 @@
    "regiao": "Grande São Paulo, Jundiaí e Bragança (DDD 11)",
    "populacao": 11911337,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
-   "abertos": 1,
+   "abertos": 3,
    "futuros": 1
   },
   {
@@ -6315,7 +6316,7 @@
    "regiao": "Campinas e Piracicaba (DDD 19)",
    "populacao": 40054,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 1,
    "futuros": 1
@@ -6326,7 +6327,7 @@
    "regiao": "Bauru, Marília e Botucatu (DDD 14)",
    "populacao": 7334,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -6337,10 +6338,10 @@
    "regiao": "Grande São Paulo, Jundiaí e Bragança (DDD 11)",
    "populacao": 81387,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
-   "abertos": 0,
-   "futuros": 2
+   "abertos": 1,
+   "futuros": 0
   },
   {
    "codigo_ibge": "3550704",
@@ -6348,7 +6349,7 @@
    "regiao": "Vale do Paraíba e Litoral Norte (DDD 12)",
    "populacao": 84514,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 0,
    "futuros": 0
@@ -6359,7 +6360,7 @@
    "regiao": "Campinas e Piracicaba (DDD 19)",
    "populacao": 10378,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 0
@@ -6370,7 +6371,7 @@
    "regiao": "Ribeirão Preto, Araraquara e Franca (DDD 16)",
    "populacao": 13533,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 0
@@ -6381,7 +6382,7 @@
    "regiao": "Baixada Santista e Vale do Ribeira (DDD 13)",
    "populacao": 338253,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 3
@@ -6414,10 +6415,10 @@
    "regiao": "Grande São Paulo, Jundiaí e Bragança (DDD 11)",
    "populacao": 286201,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
-   "abertos": 0,
-   "futuros": 2
+   "abertos": 1,
+   "futuros": 1
   },
   {
    "codigo_ibge": "3552908",
@@ -6427,7 +6428,7 @@
    "pre_edital": "PNCP (já publicou)",
    "pncp_visto_em": "2026-08-27",
    "querido_diario": false,
-   "abertos": 1,
+   "abertos": 0,
    "futuros": 0
   },
   {
@@ -6447,7 +6448,7 @@
    "regiao": "Ribeirão Preto, Araraquara e Franca (DDD 16)",
    "populacao": 5737,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 2,
    "futuros": 0
@@ -6458,7 +6459,7 @@
    "regiao": "Ribeirão Preto, Araraquara e Franca (DDD 16)",
    "populacao": 6804,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 1,
    "futuros": 1
@@ -6469,7 +6470,7 @@
    "regiao": "Campinas e Piracicaba (DDD 19)",
    "populacao": 21620,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 2
@@ -6480,7 +6481,7 @@
    "regiao": "São José do Rio Preto e Barretos (DDD 17)",
    "populacao": 26116,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 0
@@ -6502,17 +6503,17 @@
    "regiao": "Sorocaba e Itapetininga (DDD 15)",
    "populacao": 8121,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
-   "abertos": 1,
-   "futuros": 0
+   "abertos": 0,
+   "futuros": 1
   },
   {
    "codigo_ibge": "3553658",
    "nome": "Taquaral",
    "regiao": "Ribeirão Preto, Araraquara e Franca (DDD 16)",
    "populacao": 2645,
-   "pre_edital": "sem cobertura",
+   "pre_edital": "Querido Diário",
    "pncp_visto_em": null,
    "querido_diario": true,
    "abertos": 0,
@@ -6524,7 +6525,7 @@
    "regiao": "Ribeirão Preto, Araraquara e Franca (DDD 16)",
    "populacao": 53212,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 2
@@ -6535,7 +6536,7 @@
    "regiao": "Bauru, Marília e Botucatu (DDD 14)",
    "populacao": 24995,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -6559,7 +6560,7 @@
    "pre_edital": "sem cobertura",
    "pncp_visto_em": null,
    "querido_diario": false,
-   "abertos": 1,
+   "abertos": 0,
    "futuros": 0
   },
   {
@@ -6568,7 +6569,7 @@
    "regiao": "Presidente Prudente e Araçatuba (DDD 18)",
    "populacao": 15375,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 0
@@ -6579,7 +6580,7 @@
    "regiao": "Sorocaba e Itapetininga (DDD 15)",
    "populacao": 129640,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 0
@@ -6590,7 +6591,7 @@
    "regiao": "Vale do Paraíba e Litoral Norte (DDD 12)",
    "populacao": 323380,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 1,
    "futuros": 3
@@ -6601,10 +6602,10 @@
    "regiao": "Bauru, Marília e Botucatu (DDD 14)",
    "populacao": 4098,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
-   "futuros": 1
+   "futuros": 2
   },
   {
    "codigo_ibge": "3554300",
@@ -6612,7 +6613,7 @@
    "regiao": "Presidente Prudente e Araçatuba (DDD 18)",
    "populacao": 22622,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -6623,7 +6624,7 @@
    "regiao": "São José do Rio Preto e Barretos (DDD 17)",
    "populacao": 7947,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 1,
    "futuros": 0
@@ -6634,7 +6635,7 @@
    "regiao": "Sorocaba e Itapetininga (DDD 15)",
    "populacao": 38749,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -6645,7 +6646,7 @@
    "regiao": "Bauru, Marília e Botucatu (DDD 14)",
    "populacao": 2478,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -6733,9 +6734,9 @@
    "regiao": "Bauru, Marília e Botucatu (DDD 14)",
    "populacao": 65447,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
-   "abertos": 1,
+   "abertos": 0,
    "futuros": 0
   },
   {
@@ -6743,11 +6744,11 @@
    "nome": "Turiúba",
    "regiao": "Presidente Prudente e Araçatuba (DDD 18)",
    "populacao": 1832,
-   "pre_edital": "sem cobertura",
+   "pre_edital": "Querido Diário",
    "pncp_visto_em": null,
    "querido_diario": true,
    "abertos": 0,
-   "futuros": 0
+   "futuros": 1
   },
   {
    "codigo_ibge": "3555307",
@@ -6766,7 +6767,7 @@
    "regiao": "São José do Rio Preto e Barretos (DDD 17)",
    "populacao": 5461,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -6777,7 +6778,7 @@
    "regiao": "Vale do Paraíba e Litoral Norte (DDD 12)",
    "populacao": 97541,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -6799,7 +6800,7 @@
    "regiao": "São José do Rio Preto e Barretos (DDD 17)",
    "populacao": 10698,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 0
@@ -6809,11 +6810,11 @@
    "nome": "União Paulista",
    "regiao": "São José do Rio Preto e Barretos (DDD 17)",
    "populacao": 1629,
-   "pre_edital": "sem cobertura",
+   "pre_edital": "Querido Diário",
    "pncp_visto_em": null,
    "querido_diario": true,
    "abertos": 1,
-   "futuros": 4
+   "futuros": 3
   },
   {
    "codigo_ibge": "3555901",
@@ -6821,7 +6822,7 @@
    "regiao": "Bauru, Marília e Botucatu (DDD 14)",
    "populacao": 1428,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -6843,7 +6844,7 @@
    "regiao": "São José do Rio Preto e Barretos (DDD 17)",
    "populacao": 8973,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 1,
    "futuros": 0
@@ -6854,7 +6855,7 @@
    "regiao": "São José do Rio Preto e Barretos (DDD 17)",
    "populacao": 14727,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -6865,7 +6866,7 @@
    "regiao": "Campinas e Piracicaba (DDD 19)",
    "populacao": 132862,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 0,
    "futuros": 2
@@ -6898,7 +6899,7 @@
    "regiao": "Grande São Paulo, Jundiaí e Bragança (DDD 11)",
    "populacao": 52574,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -6909,7 +6910,7 @@
    "regiao": "Campinas e Piracicaba (DDD 19)",
    "populacao": 41283,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 1,
    "futuros": 1
@@ -6919,7 +6920,7 @@
    "nome": "Vera Cruz",
    "regiao": "Bauru, Marília e Botucatu (DDD 14)",
    "populacao": 10256,
-   "pre_edital": "sem cobertura",
+   "pre_edital": "Querido Diário",
    "pncp_visto_em": null,
    "querido_diario": true,
    "abertos": 1,
@@ -6964,7 +6965,7 @@
    "regiao": "São José do Rio Preto e Barretos (DDD 17)",
    "populacao": 1830,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -6975,7 +6976,7 @@
    "regiao": "Sorocaba e Itapetininga (DDD 15)",
    "populacao": 134103,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 0,
    "futuros": 2
@@ -6986,10 +6987,10 @@
    "regiao": "São José do Rio Preto e Barretos (DDD 17)",
    "populacao": 100935,
    "pre_edital": "PNCP (obrigatório)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": true,
    "abertos": 0,
-   "futuros": 1
+   "futuros": 0
   },
   {
    "codigo_ibge": "3556503",
@@ -7018,7 +7019,7 @@
    "nome": "Águas da Prata",
    "regiao": "Campinas e Piracicaba (DDD 19)",
    "populacao": 7457,
-   "pre_edital": "sem cobertura",
+   "pre_edital": "Querido Diário",
    "pncp_visto_em": null,
    "querido_diario": true,
    "abertos": 0,
@@ -7030,7 +7031,7 @@
    "regiao": "Campinas e Piracicaba (DDD 19)",
    "populacao": 18277,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 2,
    "futuros": 2
@@ -7041,7 +7042,7 @@
    "regiao": "Bauru, Marília e Botucatu (DDD 14)",
    "populacao": 7508,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
@@ -7051,7 +7052,7 @@
    "nome": "Águas de São Pedro",
    "regiao": "Campinas e Piracicaba (DDD 19)",
    "populacao": 2933,
-   "pre_edital": "sem cobertura",
+   "pre_edital": "Querido Diário",
    "pncp_visto_em": null,
    "querido_diario": true,
    "abertos": 0,
@@ -7062,7 +7063,7 @@
    "nome": "Álvares Florence",
    "regiao": "São José do Rio Preto e Barretos (DDD 17)",
    "populacao": 3980,
-   "pre_edital": "sem cobertura",
+   "pre_edital": "Querido Diário",
    "pncp_visto_em": null,
    "querido_diario": true,
    "abertos": 0,
@@ -7096,7 +7097,7 @@
    "regiao": "Bauru, Marília e Botucatu (DDD 14)",
    "populacao": 2530,
    "pre_edital": "PNCP (já publicou)",
-   "pncp_visto_em": "2026-12-10",
+   "pncp_visto_em": "2026-12-15",
    "querido_diario": false,
    "abertos": 0,
    "futuros": 1
