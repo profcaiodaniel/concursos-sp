@@ -139,6 +139,16 @@
    "encerrados": 298,
    "fontes_ok": 6,
    "fontes_total": 7
+  },
+  {
+   "gerado_em": "2026-12-24T16:30:31Z",
+   "abertos": 239,
+   "autorizados": 17,
+   "banca_em_licitacao": 23,
+   "banca_contratada": 250,
+   "encerrados": 322,
+   "fontes_ok": 6,
+   "fontes_total": 7
   }
  ]
 }

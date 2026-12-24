@@ -1,67 +1,67 @@
 {
- "gerado_em": "2026-12-21T18:57:47Z",
+ "gerado_em": "2026-12-24T16:30:31Z",
  "fontes": [
   {
    "nome": "PCI Concursos",
    "tipo": "agregador",
    "url": "https://www.pciconcursos.com.br/concursos/sudeste/",
    "papel": "Descoberta de concursos abertos (seção SP e nacional)",
-   "quando": "2026-12-21T18:57:47Z",
+   "quando": "2026-12-24T16:30:31Z",
    "ok": true,
-   "itens": 210,
+   "itens": 242,
    "erro": null,
-   "obs": "201 na seção SP, 4 na nacional, 9 federais de outros estados; 33 páginas de detalhe lidas nesta execução"
+   "obs": "233 na seção SP, 5 na nacional, 9 federais de outros estados; 57 páginas de detalhe lidas nesta execução"
   },
   {
    "nome": "Nosso Rumo",
    "tipo": "banca",
    "url": "https://www.nossorumo.org.br/",
    "papel": "Fonte primária: datas de inscrição, prova e resultado",
-   "quando": "2026-12-21T18:57:47Z",
-   "ok": true,
-   "itens": 68,
-   "erro": null,
-   "obs": "0 registros que não estavam nos agregadores"
+   "quando": "2026-12-24T16:30:31Z",
+   "ok": false,
+   "itens": 0,
+   "erro": "ConnectTimeout em https://www.nossorumo.org.br/",
+   "obs": null
   },
   {
    "nome": "Instituto Mais",
    "tipo": "banca",
    "url": "https://www.institutomais.org.br/Concursos/ConcursosAbertos",
    "papel": "Fonte primária: confirma concursos com inscrições abertas",
-   "quando": "2026-12-21T18:57:47Z",
+   "quando": "2026-12-24T16:30:31Z",
    "ok": true,
-   "itens": 3,
+   "itens": 4,
    "erro": null,
-   "obs": "3 registros confirmados na banca"
+   "obs": "4 registros confirmados na banca"
   },
   {
    "nome": "Concursos no Brasil",
    "tipo": "agregador",
    "url": "https://concursosnobrasil.com/concursos/sp/",
    "papel": "Checagem cruzada do PCI",
-   "quando": "2026-12-21T18:57:47Z",
+   "quando": "2026-12-24T16:30:31Z",
    "ok": true,
-   "itens": 106,
+   "itens": 110,
    "erro": null,
-   "obs": "4 registros que não estavam no PCI"
+   "obs": "3 registros que não estavam no PCI"
   },
   {
    "nome": "PNCP",
    "tipo": "oficial",
    "url": "https://pncp.gov.br",
    "papel": "Fase anterior ao edital: contratação da banca organizadora",
-   "quando": "2026-12-21T18:57:47Z",
+   "quando": "2026-12-24T16:30:31Z",
    "ok": true,
-   "itens": 226,
+   "itens": 361,
    "erro": null,
-   "obs": "700 contratações lidas; 4 consultas falharam"
+   "obs": "1100 contratações lidas; 2 consultas falharam"
   },
   {
    "nome": "Diário Oficial do Estado de SP",
    "tipo": "oficial",
    "url": "https://www.doe.sp.gov.br",
    "papel": "Autorizações de concurso na esfera estadual",
-   "quando": "2026-12-21T18:57:47Z",
+   "quando": "2026-12-24T16:30:31Z",
    "ok": true,
    "itens": 9,
    "erro": null,
@@ -72,11 +72,11 @@
    "tipo": "oficial",
    "url": "https://queridodiario.ok.org.br",
    "papel": "Diários oficiais de 116 municípios: autorizações, comissões e contratações",
-   "quando": "2026-12-21T18:57:47Z",
-   "ok": false,
-   "itens": 0,
-   "erro": "Querido Diário: API não respondeu. SSLError em https://api.queridodiario.ok.org.br/gazettes",
-   "obs": null
+   "quando": "2026-12-24T16:30:31Z",
+   "ok": true,
+   "itens": 16,
+   "erro": null,
+   "obs": "900 diários lidos"
   }
  ],
  "testadas_sem_uso": [
