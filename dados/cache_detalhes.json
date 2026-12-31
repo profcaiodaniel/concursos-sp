@@ -199,368 +199,6 @@
   "data_noticia": "2026-11-09",
   "coletado_em": "2026-11-14T19:00:18Z"
  },
- "https://www.pciconcursos.com.br/noticias/prefeitura-de-guaratingueta-sp-abre-concurso-publico-com-salarios-de-ate-18540": {
-  "inscricao_inicio": "2026-11-16",
-  "inscricao_fim": "2026-12-15",
-  "site_inscricao": null,
-  "taxa_min": 65.0,
-  "taxa_max": 115.0,
-  "data_prova": "2027-02-21",
-  "isencao_inicio": "2026-11-16",
-  "isencao_fim": "2026-11-20",
-  "cargos": [
-   {
-    "cargo": "Ajudante Geral",
-    "vagas": null
-   },
-   {
-    "cargo": "Auxiliar de Serviços Gerais",
-    "vagas": 5
-   },
-   {
-    "cargo": "Carpinteiro",
-    "vagas": null
-   },
-   {
-    "cargo": "Coveiro",
-    "vagas": null
-   },
-   {
-    "cargo": "Eletricista",
-    "vagas": null
-   },
-   {
-    "cargo": "Encanador",
-    "vagas": null
-   },
-   {
-    "cargo": "Padeiro",
-    "vagas": null
-   },
-   {
-    "cargo": "Pedreiro",
-    "vagas": null
-   },
-   {
-    "cargo": "Pintor",
-    "vagas": null
-   },
-   {
-    "cargo": "Vigia",
-    "vagas": 2
-   },
-   {
-    "cargo": "Agente de Trânsito",
-    "vagas": 1
-   },
-   {
-    "cargo": "Agente Sanitário",
-    "vagas": null
-   },
-   {
-    "cargo": "Auxiliar de Desenvolvimento Infantil",
-    "vagas": 2
-   },
-   {
-    "cargo": "Auxiliar em Saúde Bucal",
-    "vagas": 4
-   },
-   {
-    "cargo": "Escriturário",
-    "vagas": 20
-   },
-   {
-    "cargo": "Fiscal de Feiras e Mercados",
-    "vagas": 2
-   },
-   {
-    "cargo": "Fiscal de Posturas",
-    "vagas": 1
-   },
-   {
-    "cargo": "Inspetor de Alunos",
-    "vagas": 1
-   },
-   {
-    "cargo": "Motorista",
-    "vagas": null
-   },
-   {
-    "cargo": "Secretário de Escola",
-    "vagas": 2
-   },
-   {
-    "cargo": "Técnico de Enfermagem",
-    "vagas": 2
-   },
-   {
-    "cargo": "Técnico de Enfermagem do Trabalho",
-    "vagas": 1
-   },
-   {
-    "cargo": "Técnico de Segurança do Trabalho",
-    "vagas": null
-   },
-   {
-    "cargo": "Técnico em Prótese Oral",
-    "vagas": 1
-   },
-   {
-    "cargo": "Topógrafo",
-    "vagas": 1
-   },
-   {
-    "cargo": "Analista de Sistemas",
-    "vagas": 1
-   },
-   {
-    "cargo": "Arquiteto",
-    "vagas": null
-   },
-   {
-    "cargo": "Assistente Social",
-    "vagas": 5
-   },
-   {
-    "cargo": "Auxiliar Jurídico",
-    "vagas": 5
-   },
-   {
-    "cargo": "Bibliotecário",
-    "vagas": 1
-   },
-   {
-    "cargo": "Contador",
-    "vagas": 1
-   },
-   {
-    "cargo": "Coordenador Pedagógico",
-    "vagas": 3
-   },
-   {
-    "cargo": "Dentista",
-    "vagas": 5
-   },
-   {
-    "cargo": "Dentista de Saúde da Família",
-    "vagas": 1
-   },
-   {
-    "cargo": "Diretor de Escola",
-    "vagas": 1
-   },
-   {
-    "cargo": "Enfermeiro",
-    "vagas": null
-   },
-   {
-    "cargo": "Engenheiro Agrônomo",
-    "vagas": null
-   },
-   {
-    "cargo": "Engenheiro Ambiental",
-    "vagas": null
-   },
-   {
-    "cargo": "Engenheiro Civil",
-    "vagas": null
-   },
-   {
-    "cargo": "Engenheiro de Segurança do Trabalho",
-    "vagas": null
-   },
-   {
-    "cargo": "Engenheiro de Tráfego",
-    "vagas": 1
-   },
-   {
-    "cargo": "Engenheiro Eletricista",
-    "vagas": null
-   },
-   {
-    "cargo": "Farmacêutico",
-    "vagas": 2
-   },
-   {
-    "cargo": "Fiscal de Tributos",
-    "vagas": null
-   },
-   {
-    "cargo": "Fisioterapeuta",
-    "vagas": 1
-   },
-   {
-    "cargo": "Fonoaudiólogo",
-    "vagas": null
-   },
-   {
-    "cargo": "Jornalista",
-    "vagas": 1
-   },
-   {
-    "cargo": "Médico Cardiologista",
-    "vagas": 1
-   },
-   {
-    "cargo": "Médico Clínico Geral",
-    "vagas": 1
-   },
-   {
-    "cargo": "Médico Cirurgião Pediátrico",
-    "vagas": 1
-   },
-   {
-    "cargo": "Médico Cirurgião Vascular",
-    "vagas": 1
-   },
-   {
-    "cargo": "Médico Coloproctologista",
-    "vagas": 1
-   },
-   {
-    "cargo": "Médico Dermatologista",
-    "vagas": 1
-   },
-   {
-    "cargo": "Médico do Trabalho",
-    "vagas": 1
-   },
-   {
-    "cargo": "Médico Gastroenterologista",
-    "vagas": null
-   },
-   {
-    "cargo": "Médico Geriatra",
-    "vagas": 1
-   },
-   {
-    "cargo": "Médico Ginecologista/Obstetrícia",
-    "vagas": 1
-   },
-   {
-    "cargo": "Médico Infectologista",
-    "vagas": 1
-   },
-   {
-    "cargo": "Médico Neurologista",
-    "vagas": 1
-   },
-   {
-    "cargo": "Médico Neurologista Pediátrico",
-    "vagas": 1
-   },
-   {
-    "cargo": "Médico Oftalmologista",
-    "vagas": 1
-   },
-   {
-    "cargo": "Médico Ortopedista",
-    "vagas": 1
-   },
-   {
-    "cargo": "Médico Otorrinolaringologista",
-    "vagas": 1
-   },
-   {
-    "cargo": "Médico Pediatra",
-    "vagas": 1
-   },
-   {
-    "cargo": "Médico Pneumologista",
-    "vagas": 1
-   },
-   {
-    "cargo": "Médico Psiquiatra",
-    "vagas": 1
-   },
-   {
-    "cargo": "Médico de Saúde da Família",
-    "vagas": 2
-   },
-   {
-    "cargo": "Procurador Municipal",
-    "vagas": 1
-   },
-   {
-    "cargo": "Professor de Educação Básica I - Educação Infantil",
-    "vagas": null
-   },
-   {
-    "cargo": "Professor de Educação Básica I - Ensino Fundamental",
-    "vagas": null
-   },
-   {
-    "cargo": "Professor de Educação Básica II - Artes",
-    "vagas": 1
-   },
-   {
-    "cargo": "Professor de Educação Básica II - Ciências Físicas e Biológicas",
-    "vagas": null
-   },
-   {
-    "cargo": "Professor de Educação Básica II - Educação Especial Deficiência Auditiva",
-    "vagas": null
-   },
-   {
-    "cargo": "Professor de Educação Básica II - Educação Especial Deficiência Intelectual",
-    "vagas": 2
-   },
-   {
-    "cargo": "Professor de Educação Básica II - Educação Especial Deficiência Visual",
-    "vagas": null
-   },
-   {
-    "cargo": "Professor de Educação Básica II - Educação Física",
-    "vagas": null
-   },
-   {
-    "cargo": "Professor de Educação Básica II - Geografia",
-    "vagas": 1
-   },
-   {
-    "cargo": "Professor de Educação Básica II - História",
-    "vagas": null
-   },
-   {
-    "cargo": "Professor de Educação Básica II - Inglês",
-    "vagas": 1
-   },
-   {
-    "cargo": "Professor de Educação Básica II - Matemática",
-    "vagas": null
-   },
-   {
-    "cargo": "Professor de Educação Básica II - Português",
-    "vagas": null
-   },
-   {
-    "cargo": "Professor Monitor de Creche",
-    "vagas": 3
-   },
-   {
-    "cargo": "Psicólogo",
-    "vagas": 2
-   },
-   {
-    "cargo": "Publicitário",
-    "vagas": 1
-   },
-   {
-    "cargo": "Terapeuta Ocupacional",
-    "vagas": 1
-   },
-   {
-    "cargo": "Vice-diretor de Escola",
-    "vagas": 1
-   }
-  ],
-  "bancas": [
-   "Vunesp"
-  ],
-  "links": [],
-  "data_noticia": "2026-11-04",
-  "coletado_em": "2026-11-14T19:00:20Z"
- },
  "https://www.pciconcursos.com.br/noticias/prefeitura-de-birigui-sp-abre-concurso-publico-com-salarios-de-ate-13881": {
   "inscricao_inicio": "2026-10-22",
   "inscricao_fim": "2026-12-10",
@@ -1521,56 +1159,6 @@
   "data_noticia": "2026-11-19",
   "coletado_em": "2026-11-19T18:17:27Z"
  },
- "https://www.pciconcursos.com.br/noticias/prefeitura-de-pilar-do-sul-sp-abre-concurso-publico-com-salarios-de-ate-6593": {
-  "inscricao_inicio": "2026-11-26",
-  "inscricao_fim": "2026-12-28",
-  "site_inscricao": "www.aplicativa.net.br",
-  "taxa_min": 18.65,
-  "taxa_max": 18.65,
-  "data_prova": "2027-01-31",
-  "isencao_inicio": "2026-11-26",
-  "isencao_fim": "2026-11-30",
-  "cargos": [
-   {
-    "cargo": "Tratorista",
-    "vagas": 1
-   },
-   {
-    "cargo": "Agente de Fiscalização Tributária",
-    "vagas": null
-   },
-   {
-    "cargo": "Dentista",
-    "vagas": 1
-   },
-   {
-    "cargo": "Enfermeiro",
-    "vagas": null
-   },
-   {
-    "cargo": "Médico Ginecologista",
-    "vagas": 1
-   },
-   {
-    "cargo": "Médico Psiquiatra",
-    "vagas": 1
-   },
-   {
-    "cargo": "Nutricionista",
-    "vagas": null
-   },
-   {
-    "cargo": "Psicólogo",
-    "vagas": 1
-   }
-  ],
-  "bancas": [
-   "Aplicativa"
-  ],
-  "links": [],
-  "data_noticia": "2026-11-17",
-  "coletado_em": "2026-11-19T18:17:37Z"
- },
  "https://www.pciconcursos.com.br/noticias/unesp-sp-abre-concurso-para-professor-titular-no-instituto-de-ciencia-e-tecnologia-de-sorocaba": {
   "inscricao_inicio": "2026-11-25",
   "inscricao_fim": "2027-01-08",
@@ -1950,21 +1538,6 @@
   "data_noticia": "2026-10-27",
   "coletado_em": "2026-11-26T19:00:21Z"
  },
- "https://www.pciconcursos.com.br/noticias/prefeitura-de-barrinha-sp-abre-processo-seletivo-para-cadastro-reserva-em-diversas-areas": {
-  "inscricao_inicio": "2026-11-27",
-  "inscricao_fim": "2026-12-28",
-  "site_inscricao": "www.inepam.org.br",
-  "taxa_min": 50.0,
-  "taxa_max": 80.0,
-  "data_prova": "2027-01-10",
-  "isencao_inicio": null,
-  "isencao_fim": null,
-  "cargos": [],
-  "bancas": [],
-  "links": [],
-  "data_noticia": "2026-11-26",
-  "coletado_em": "2026-11-26T19:00:30Z"
- },
  "https://www.pciconcursos.com.br/noticias/prefeitura-de-cruzeiro-sp-abre-selecao-para-professores-e-tecnicos-escolares": {
   "inscricao_inicio": "2026-11-27",
   "inscricao_fim": "2027-01-04",
@@ -2173,50 +1746,6 @@
   "links": [],
   "data_noticia": "2026-11-25",
   "coletado_em": "2026-11-26T19:01:11Z"
- },
- "https://www.pciconcursos.com.br/noticias/cro-pr-abre-concurso-publico-com-12-vagas-e-salarios-de-ate-14318": {
-  "inscricao_inicio": "2026-11-30",
-  "inscricao_fim": "2026-12-29",
-  "site_inscricao": null,
-  "taxa_min": 70.0,
-  "taxa_max": 100.0,
-  "data_prova": "2027-02-28",
-  "isencao_inicio": "2026-11-30",
-  "isencao_fim": "2026-12-02",
-  "cargos": [
-   {
-    "cargo": "Auxiliar Administrativo",
-    "vagas": 3
-   },
-   {
-    "cargo": "Técnico em Informática",
-    "vagas": 1
-   },
-   {
-    "cargo": "Analista de Conteúdo e IA",
-    "vagas": 1
-   },
-   {
-    "cargo": "Analista de Recursos Humanos",
-    "vagas": 1
-   },
-   {
-    "cargo": "Contador",
-    "vagas": 1
-   },
-   {
-    "cargo": "Procurador Jurídico",
-    "vagas": 1
-   },
-   {
-    "cargo": "Fiscal",
-    "vagas": 2
-   }
-  ],
-  "bancas": [],
-  "links": [],
-  "data_noticia": "2026-11-24",
-  "coletado_em": "2026-11-26T19:01:12Z"
  },
  "https://www.pciconcursos.com.br/noticias/prefeitura-de-jandira-sp-abre-quatro-concursos-com-1380-vagas-e-salarios-de-ate-12-mil": {
   "inscricao_inicio": null,
@@ -2758,23 +2287,6 @@
   "data_noticia": "2026-11-30",
   "coletado_em": "2026-11-30T22:36:24Z"
  },
- "https://www.pciconcursos.com.br/noticias/fundhas-sp-abre-concurso-com-20-vagas-e-cadastro-reserva-em-diversas-areas": {
-  "inscricao_inicio": "2026-11-27",
-  "inscricao_fim": "2026-12-28",
-  "site_inscricao": "www.avancasp.org.br",
-  "taxa_min": 68.0,
-  "taxa_max": 85.0,
-  "data_prova": "2027-01-31",
-  "isencao_inicio": null,
-  "isencao_fim": "2026-12-02",
-  "cargos": [],
-  "bancas": [
-   "Avança SP"
-  ],
-  "links": [],
-  "data_noticia": "2026-11-27",
-  "coletado_em": "2026-11-30T22:36:28Z"
- },
  "https://www.pciconcursos.com.br/noticias/prefeitura-de-itu-sp-abre-concurso-com-94-vagas-e-salarios-de-ate-18847": {
   "inscricao_inicio": "2026-11-27",
   "inscricao_fim": "2027-02-15",
@@ -3168,118 +2680,6 @@
   "links": [],
   "data_noticia": "2026-11-27",
   "coletado_em": "2026-11-30T22:36:35Z"
- },
- "https://www.pciconcursos.com.br/noticias/prefeitura-de-engenheiro-coelho-sp-abre-concurso-com-82-vagas-e-salarios-de-ate-7069": {
-  "inscricao_inicio": "2026-11-27",
-  "inscricao_fim": "2026-12-28",
-  "site_inscricao": "www.avancasp.org.br",
-  "taxa_min": 57.0,
-  "taxa_max": 97.0,
-  "data_prova": "2027-01-31",
-  "isencao_inicio": null,
-  "isencao_fim": "2026-12-02",
-  "cargos": [
-   {
-    "cargo": "Auxiliar de Limpeza I",
-    "vagas": 15
-   },
-   {
-    "cargo": "Merendeira Escolar",
-    "vagas": 15
-   },
-   {
-    "cargo": "Auxiliar de Secretariado I",
-    "vagas": 5
-   },
-   {
-    "cargo": "Inspetor de Alunos",
-    "vagas": 10
-   },
-   {
-    "cargo": "Monitor de Ônibus Escolar",
-    "vagas": 4
-   },
-   {
-    "cargo": "Motorista II",
-    "vagas": 10
-   },
-   {
-    "cargo": "Pajem I",
-    "vagas": 5
-   },
-   {
-    "cargo": "Assistente Social",
-    "vagas": 1
-   },
-   {
-    "cargo": "Coordenador Pedagógico",
-    "vagas": 1
-   },
-   {
-    "cargo": "Nutricionista",
-    "vagas": 1
-   },
-   {
-    "cargo": "Professor Auxiliar",
-    "vagas": 4
-   },
-   {
-    "cargo": "Professor de Educação Básica I",
-    "vagas": 5
-   },
-   {
-    "cargo": "Professor de Educação Básica II, Artes",
-    "vagas": 1
-   },
-   {
-    "cargo": "Professor de Educação Básica II, Língua Inglesa",
-    "vagas": 1
-   },
-   {
-    "cargo": "Professor de Educação Física 20h",
-    "vagas": 1
-   },
-   {
-    "cargo": "Professor de Informática",
-    "vagas": 1
-   },
-   {
-    "cargo": "Professor de Música",
-    "vagas": 1
-   },
-   {
-    "cargo": "Professor de Primeira Infância",
-    "vagas": 1
-   }
-  ],
-  "bancas": [
-   "Avança SP"
-  ],
-  "links": [],
-  "data_noticia": "2026-11-27",
-  "coletado_em": "2026-11-30T22:36:38Z"
- },
- "https://www.pciconcursos.com.br/noticias/prefeitura-de-pilar-do-sul-sp-abre-vaga-para-guarda-civil-municipal-feminina": {
-  "inscricao_inicio": "2026-11-26",
-  "inscricao_fim": "2026-12-28",
-  "site_inscricao": "www.aplicativa.net.br",
-  "taxa_min": 18.65,
-  "taxa_max": 18.65,
-  "data_prova": "2027-01-31",
-  "isencao_inicio": "2026-11-26",
-  "isencao_fim": "2026-11-30",
-  "cargos": [
-   {
-    "cargo": "Guarda Civil Municipal Feminino 1ª Classe",
-    "vagas": 1
-   }
-  ],
-  "bancas": [
-   "Aplicativa"
-  ],
-  "links": [],
-  "data_noticia": "2026-11-27",
-  "coletado_em": "2026-11-30T22:36:48Z"
  },
  "https://www.pciconcursos.com.br/noticias/unesp-sp-abre-concursos-para-professor-titular-com-salario-de-25261-em-sorocaba": {
   "inscricao_inicio": "2026-12-07",
@@ -3749,117 +3149,6 @@
   "links": [],
   "data_noticia": "2026-12-02",
   "coletado_em": "2026-12-04T06:58:35Z"
- },
- "https://www.pciconcursos.com.br/noticias/prefeitura-de-piacatu-sp-abre-concurso-publico-com-vagas-em-todos-os-niveis-de-escolaridade": {
-  "inscricao_inicio": "2026-12-02",
-  "inscricao_fim": "2026-12-29",
-  "site_inscricao": null,
-  "taxa_min": 40.0,
-  "taxa_max": 80.0,
-  "data_prova": "2027-01-17",
-  "isencao_inicio": null,
-  "isencao_fim": null,
-  "cargos": [
-   {
-    "cargo": "Auxiliar de Serviços Gerais Feminino",
-    "vagas": null
-   },
-   {
-    "cargo": "Motorista",
-    "vagas": null
-   },
-   {
-    "cargo": "Auxiliar Administrativo",
-    "vagas": null
-   },
-   {
-    "cargo": "Auxiliar de Creche/Escola",
-    "vagas": null
-   },
-   {
-    "cargo": "Auxiliar de Farmácia",
-    "vagas": null
-   },
-   {
-    "cargo": "Auxiliar de Odontologia",
-    "vagas": null
-   },
-   {
-    "cargo": "Eletricista",
-    "vagas": null
-   },
-   {
-    "cargo": "Orientador Social",
-    "vagas": 1
-   },
-   {
-    "cargo": "Técnico em Enfermagem",
-    "vagas": null
-   },
-   {
-    "cargo": "Assistente Social",
-    "vagas": null
-   },
-   {
-    "cargo": "Cirurgião Dentista",
-    "vagas": null
-   },
-   {
-    "cargo": "Dentista ESF",
-    "vagas": null
-   },
-   {
-    "cargo": "Educador Físico",
-    "vagas": null
-   },
-   {
-    "cargo": "Fisioterapeuta",
-    "vagas": null
-   },
-   {
-    "cargo": "Fonoaudiólogo",
-    "vagas": null
-   },
-   {
-    "cargo": "Nutricionista",
-    "vagas": null
-   },
-   {
-    "cargo": "Psicólogo",
-    "vagas": null
-   },
-   {
-    "cargo": "Psicopedagogo",
-    "vagas": 1
-   },
-   {
-    "cargo": "Terapeuta Ocupacional",
-    "vagas": null
-   }
-  ],
-  "bancas": [
-   "GL Consultoria"
-  ],
-  "links": [],
-  "data_noticia": "2026-12-01",
-  "coletado_em": "2026-12-04T06:58:40Z"
- },
- "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-miguel-arcanjo-sp-abre-selecao-para-fonoaudiologo-com-registro-profissional": {
-  "inscricao_inicio": "2026-12-03",
-  "inscricao_fim": "2026-12-28",
-  "site_inscricao": "www.avancasp.org.br",
-  "taxa_min": 72.0,
-  "taxa_max": 72.0,
-  "data_prova": null,
-  "isencao_inicio": null,
-  "isencao_fim": "2026-12-07",
-  "cargos": [],
-  "bancas": [
-   "Avança SP"
-  ],
-  "links": [],
-  "data_noticia": "2026-12-03",
-  "coletado_em": "2026-12-04T06:58:43Z"
  },
  "https://www.pciconcursos.com.br/noticias/prefeitura-de-taiuva-sp-abre-concurso-e-selecao-com-30-vagas-e-salarios-de-ate-9906": {
   "inscricao_inicio": "2026-12-02",
@@ -4692,42 +3981,6 @@
   "data_noticia": "2026-12-07",
   "coletado_em": "2026-12-07T22:53:12Z"
  },
- "https://www.pciconcursos.com.br/noticias/prefeitura-de-uniao-paulista-sp-abre-concurso-publico-com-salarios-de-ate-6370": {
-  "inscricao_inicio": "2026-12-05",
-  "inscricao_fim": "2026-12-28",
-  "site_inscricao": null,
-  "taxa_min": 60.0,
-  "taxa_max": 100.0,
-  "data_prova": "2027-01-31",
-  "isencao_inicio": "2026-12-05",
-  "isencao_fim": "2026-12-10",
-  "cargos": [
-   {
-    "cargo": "Motorista",
-    "vagas": 9
-   },
-   {
-    "cargo": "Agente de Combate às Endemias",
-    "vagas": 1
-   },
-   {
-    "cargo": "Professor de Educação Infantil",
-    "vagas": 2
-   },
-   {
-    "cargo": "Psicólogo",
-    "vagas": 1
-   },
-   {
-    "cargo": "Médico Clínico Geral",
-    "vagas": 1
-   }
-  ],
-  "bancas": [],
-  "links": [],
-  "data_noticia": "2026-12-04",
-  "coletado_em": "2026-12-07T22:53:14Z"
- },
  "https://www.pciconcursos.com.br/noticias/prefeitura-de-itapetininga-sp-abre-vagas-para-motorista-de-transporte-coletivo": {
   "inscricao_inicio": "2027-01-11",
   "inscricao_fim": "2027-01-22",
@@ -4875,23 +4128,6 @@
   "links": [],
   "data_noticia": "2026-12-07",
   "coletado_em": "2026-12-07T22:53:25Z"
- },
- "https://www.pciconcursos.com.br/noticias/cirsop-sp-abre-concurso-publico-com-salarios-de-ate-9000-000": {
-  "inscricao_inicio": "2026-12-14",
-  "inscricao_fim": "2027-01-14",
-  "site_inscricao": null,
-  "taxa_min": 60.0,
-  "taxa_max": 100.0,
-  "data_prova": null,
-  "isencao_inicio": null,
-  "isencao_fim": null,
-  "cargos": [],
-  "bancas": [
-   "GL Consultoria"
-  ],
-  "links": [],
-  "data_noticia": "2026-12-10",
-  "coletado_em": "2026-12-11T02:38:53Z"
  },
  "https://www.pciconcursos.com.br/noticias/unesp-dracena-sp-abre-concurso-publico-com-salario-de-6537-para-nivel-medio": {
   "inscricao_inicio": "2026-12-16",
@@ -5231,21 +4467,6 @@
   "data_noticia": "2026-12-09",
   "coletado_em": "2026-12-11T02:39:24Z"
  },
- "https://www.pciconcursos.com.br/noticias/prefeitura-de-ouro-verde-sp-abre-processo-seletivo-para-cadastro-de-reserva-na-area-da-educacao": {
-  "inscricao_inicio": "2026-12-11",
-  "inscricao_fim": "2026-12-30",
-  "site_inscricao": null,
-  "taxa_min": 50.0,
-  "taxa_max": 50.0,
-  "data_prova": "2027-01-10",
-  "isencao_inicio": "2026-12-11",
-  "isencao_fim": "2026-12-14",
-  "cargos": [],
-  "bancas": [],
-  "links": [],
-  "data_noticia": "2026-12-10",
-  "coletado_em": "2026-12-11T02:39:25Z"
- },
  "https://www.pciconcursos.com.br/noticias/unesp-sp-abre-concurso-para-professor-substituto-de-medicina-veterinaria-em-botucatu": {
   "inscricao_inicio": "2026-12-15",
   "inscricao_fim": "2027-01-11",
@@ -5550,38 +4771,6 @@
   "links": [],
   "data_noticia": "2026-10-30",
   "coletado_em": "2026-12-15T06:39:52Z"
- },
- "https://www.pciconcursos.com.br/noticias/prefeitura-de-capela-do-alto-sp-abre-concurso-com-vagas-para-professores-e-psicopedagogo": {
-  "inscricao_inicio": "2026-12-11",
-  "inscricao_fim": "2026-12-28",
-  "site_inscricao": null,
-  "taxa_min": 60.0,
-  "taxa_max": 60.0,
-  "data_prova": "2027-01-24",
-  "isencao_inicio": "2026-12-14",
-  "isencao_fim": "2026-12-15",
-  "cargos": [
-   {
-    "cargo": "Professor de Educação Básica II",
-    "vagas": 1
-   },
-   {
-    "cargo": "Professor de Educação Básica III Língua Portuguesa",
-    "vagas": 1
-   },
-   {
-    "cargo": "Professor Adjunto III",
-    "vagas": 1
-   },
-   {
-    "cargo": "Psicopedagogo",
-    "vagas": 1
-   }
-  ],
-  "bancas": [],
-  "links": [],
-  "data_noticia": "2026-12-11",
-  "coletado_em": "2026-12-15T06:39:57Z"
  },
  "https://www.pciconcursos.com.br/noticias/prefeitura-de-guarulhos-sp-abre-concurso-com-10-vagas-para-analista-de-tecnologia-da-informacao": {
   "inscricao_inicio": "2026-12-12",
@@ -6318,38 +5507,6 @@
   "data_noticia": "2026-12-15",
   "coletado_em": "2026-12-17T15:49:30Z"
  },
- "https://www.pciconcursos.com.br/noticias/prefeitura-de-capela-do-alto-sp-abre-processo-seletivo-para-cadastro-reserva-com-salarios-de-ate-5373": {
-  "inscricao_inicio": "2026-12-16",
-  "inscricao_fim": "2026-12-30",
-  "site_inscricao": null,
-  "taxa_min": 30.0,
-  "taxa_max": 40.0,
-  "data_prova": "2027-01-17",
-  "isencao_inicio": null,
-  "isencao_fim": null,
-  "cargos": [],
-  "bancas": [
-   "GL Consultoria"
-  ],
-  "links": [],
-  "data_noticia": "2026-12-16",
-  "coletado_em": "2026-12-17T15:49:32Z"
- },
- "https://www.pciconcursos.com.br/noticias/prefeitura-de-dracena-sp-abre-selecao-para-cadastro-de-reserva-na-educacao": {
-  "inscricao_inicio": "2026-12-26",
-  "inscricao_fim": "2026-12-29",
-  "site_inscricao": null,
-  "taxa_min": 5.0,
-  "taxa_max": 8.0,
-  "data_prova": "2027-02-07",
-  "isencao_inicio": "2026-12-16",
-  "isencao_fim": "2026-12-17",
-  "cargos": [],
-  "bancas": [],
-  "links": [],
-  "data_noticia": "2026-12-16",
-  "coletado_em": "2026-12-17T15:49:33Z"
- },
  "https://www.pciconcursos.com.br/noticias/prefeitura-de-dracena-sp-abre-selecao-para-cadastro-reserva-de-professores-eventuais": {
   "inscricao_inicio": "2026-12-16",
   "inscricao_fim": "2027-01-05",
@@ -6449,40 +5606,6 @@
   "links": [],
   "data_noticia": "2026-12-15",
   "coletado_em": "2026-12-17T15:49:40Z"
- },
- "https://www.pciconcursos.com.br/noticias/prefeitura-de-ouro-verde-sp-abre-concurso-publico-para-cadastro-reserva-em-diversas-areas": {
-  "inscricao_inicio": "2026-12-16",
-  "inscricao_fim": "2026-12-28",
-  "site_inscricao": null,
-  "taxa_min": 30.0,
-  "taxa_max": 100.0,
-  "data_prova": "2027-01-17",
-  "isencao_inicio": null,
-  "isencao_fim": null,
-  "cargos": [],
-  "bancas": [
-   "GL Consultoria"
-  ],
-  "links": [],
-  "data_noticia": "2026-12-16",
-  "coletado_em": "2026-12-17T15:49:42Z"
- },
- "https://www.pciconcursos.com.br/noticias/prefeitura-de-severinia-sp-abre-processo-seletivo-para-professores-temporarios-em-diversas-areas": {
-  "inscricao_inicio": "2026-12-16",
-  "inscricao_fim": "2026-12-30",
-  "site_inscricao": "www.aplicativa.net.br",
-  "taxa_min": 60.0,
-  "taxa_max": 60.0,
-  "data_prova": "2027-01-17",
-  "isencao_inicio": "2026-12-16",
-  "isencao_fim": "2026-12-18",
-  "cargos": [],
-  "bancas": [
-   "Aplicativa"
-  ],
-  "links": [],
-  "data_noticia": "2026-12-16",
-  "coletado_em": "2026-12-17T15:49:45Z"
  },
  "https://www.pciconcursos.com.br/noticias/prefeitura-de-santana-de-parnaiba-sp-abre-concurso-para-medicos-com-14-vagas-e-cadastro-reserva": {
   "inscricao_inicio": "2026-12-17",
@@ -7096,90 +6219,6 @@
   "data_noticia": "2026-12-18",
   "coletado_em": "2026-12-21T18:58:19Z"
  },
- "https://www.pciconcursos.com.br/noticias/prefeitura-de-engenheiro-coelho-sp-abre-processo-seletivo-com-78-vagas-e-cadastro-reserva": {
-  "inscricao_inicio": "2026-12-17",
-  "inscricao_fim": "2026-12-30",
-  "site_inscricao": "www.inepam.org.br",
-  "taxa_min": 43.0,
-  "taxa_max": 50.0,
-  "data_prova": "2027-01-10",
-  "isencao_inicio": null,
-  "isencao_fim": null,
-  "cargos": [
-   {
-    "cargo": "Auxiliar de Limpeza I",
-    "vagas": 10
-   },
-   {
-    "cargo": "Merendeira Escolar",
-    "vagas": 10
-   },
-   {
-    "cargo": "Acompanhante de Apoio Escolar",
-    "vagas": 15
-   },
-   {
-    "cargo": "Auxiliar de Secretariado I",
-    "vagas": 3
-   },
-   {
-    "cargo": "Inspetor de Alunos",
-    "vagas": 7
-   },
-   {
-    "cargo": "Monitor de Ônibus Escolar",
-    "vagas": 4
-   },
-   {
-    "cargo": "Motorista II",
-    "vagas": 10
-   },
-   {
-    "cargo": "Pajem I",
-    "vagas": 5
-   },
-   {
-    "cargo": "Professor Auxiliar",
-    "vagas": 4
-   },
-   {
-    "cargo": "Professor de Educação Básica I",
-    "vagas": 3
-   },
-   {
-    "cargo": "Professor de Educação Básica II Artes",
-    "vagas": 1
-   },
-   {
-    "cargo": "Professor de Educação Básica II Língua Inglesa",
-    "vagas": 1
-   },
-   {
-    "cargo": "Professor de Educação Especial",
-    "vagas": 1
-   },
-   {
-    "cargo": "Professor de Educação Física 20h",
-    "vagas": 1
-   },
-   {
-    "cargo": "Professor de Informática",
-    "vagas": 1
-   },
-   {
-    "cargo": "Professor de Música",
-    "vagas": 1
-   },
-   {
-    "cargo": "Professor de Primeira Infância",
-    "vagas": 1
-   }
-  ],
-  "bancas": [],
-  "links": [],
-  "data_noticia": "2026-12-21",
-  "coletado_em": "2026-12-21T18:58:21Z"
- },
  "https://www.pciconcursos.com.br/noticias/prefeitura-de-franca-sp-abre-concursos-publicos-para-cadastro-reserva-em-diversas-areas": {
   "inscricao_inicio": "2026-12-18",
   "inscricao_fim": "2027-01-18",
@@ -7218,21 +6257,6 @@
   "links": [],
   "data_noticia": "2026-12-18",
   "coletado_em": "2026-12-21T18:58:24Z"
- },
- "https://www.pciconcursos.com.br/noticias/prefeitura-de-herculandia-sp-abre-processo-seletivo-para-cadastro-reserva-em-diversos-niveis": {
-  "inscricao_inicio": "2026-12-21",
-  "inscricao_fim": "2026-12-30",
-  "site_inscricao": null,
-  "taxa_min": 40.0,
-  "taxa_max": 70.0,
-  "data_prova": "2027-01-10",
-  "isencao_inicio": null,
-  "isencao_fim": null,
-  "cargos": [],
-  "bancas": [],
-  "links": [],
-  "data_noticia": "2026-12-17",
-  "coletado_em": "2026-12-21T18:58:26Z"
  },
  "https://www.pciconcursos.com.br/noticias/prefeitura-de-mendonca-sp-abre-processo-seletivo-para-diversos-cargos-e-cadastro-reserva": {
   "inscricao_inicio": "2026-12-22",
@@ -8487,251 +7511,6 @@
   "data_noticia": "2026-12-24",
   "coletado_em": "2026-12-24T16:31:19Z"
  },
- "https://www.pciconcursos.com.br/noticias/prefeitura-de-nova-luzitania-sp-abre-processo-seletivo-para-cargos-na-area-da-educacao": {
-  "inscricao_inicio": "2026-12-28",
-  "inscricao_fim": "2026-12-30",
-  "site_inscricao": "www.inepam.org.br",
-  "taxa_min": 60.0,
-  "taxa_max": 75.0,
-  "data_prova": null,
-  "isencao_inicio": null,
-  "isencao_fim": null,
-  "cargos": [],
-  "bancas": [],
-  "links": [],
-  "data_noticia": "2026-12-24",
-  "coletado_em": "2026-12-24T16:31:21Z"
- },
- "https://www.pciconcursos.com.br/noticias/prefeitura-de-paraiso-sp-retifica-concurso-com-53-vagas-e-salarios-de-ate-13-9-mil": {
-  "inscricao_inicio": "2026-12-15",
-  "inscricao_fim": "2026-12-29",
-  "site_inscricao": null,
-  "taxa_min": 80.0,
-  "taxa_max": 150.0,
-  "data_prova": "2027-01-17",
-  "isencao_inicio": null,
-  "isencao_fim": null,
-  "cargos": [
-   {
-    "cargo": "Auxiliar de Serviços Diversos",
-    "vagas": 1
-   },
-   {
-    "cargo": "Braçal",
-    "vagas": 1
-   },
-   {
-    "cargo": "Coveiro",
-    "vagas": 1
-   },
-   {
-    "cargo": "Pedreiro",
-    "vagas": 1
-   },
-   {
-    "cargo": "Tratorista",
-    "vagas": 1
-   },
-   {
-    "cargo": "Agente Comunitário de Saúde",
-    "vagas": 1
-   },
-   {
-    "cargo": "Analista do Departamento Pessoal e Recursos Humanos",
-    "vagas": 1
-   },
-   {
-    "cargo": "Atendente",
-    "vagas": 1
-   },
-   {
-    "cargo": "Auxiliar de Consultório Dentário",
-    "vagas": 1
-   },
-   {
-    "cargo": "Auxiliar de Consultório Dentário do ESF",
-    "vagas": 1
-   },
-   {
-    "cargo": "Cuidador Escolar",
-    "vagas": 1
-   },
-   {
-    "cargo": "Escriturário",
-    "vagas": 1
-   },
-   {
-    "cargo": "Guarda Municipal",
-    "vagas": 1
-   },
-   {
-    "cargo": "Inspetor de Alunos",
-    "vagas": 1
-   },
-   {
-    "cargo": "Monitor do Transporte Escolar",
-    "vagas": 1
-   },
-   {
-    "cargo": "Motorista",
-    "vagas": 1
-   },
-   {
-    "cargo": "Operador de Máquinas",
-    "vagas": 1
-   },
-   {
-    "cargo": "Técnico em Edificações",
-    "vagas": 1
-   },
-   {
-    "cargo": "Técnico em Enfermagem",
-    "vagas": 1
-   },
-   {
-    "cargo": "Técnico em Farmácia",
-    "vagas": 1
-   },
-   {
-    "cargo": "Técnico em Informática",
-    "vagas": 1
-   },
-   {
-    "cargo": "Almoxarife",
-    "vagas": 1
-   },
-   {
-    "cargo": "Assistente Social",
-    "vagas": 1
-   },
-   {
-    "cargo": "Assistente Social do CRAS",
-    "vagas": 1
-   },
-   {
-    "cargo": "Assistente Social Educacional",
-    "vagas": 1
-   },
-   {
-    "cargo": "Dentista E.S.F.",
-    "vagas": 1
-   },
-   {
-    "cargo": "Encarregado do Patrimônio Municipal",
-    "vagas": 1
-   },
-   {
-    "cargo": "Enfermeiro",
-    "vagas": 1
-   },
-   {
-    "cargo": "Enfermeiro PACS/E.S.F.",
-    "vagas": 1
-   },
-   {
-    "cargo": "Engenheiro Civil",
-    "vagas": 1
-   },
-   {
-    "cargo": "Farmacêutico",
-    "vagas": 1
-   },
-   {
-    "cargo": "Fisioterapeuta",
-    "vagas": 1
-   },
-   {
-    "cargo": "Fonoaudiólogo",
-    "vagas": 1
-   },
-   {
-    "cargo": "Lançador",
-    "vagas": 1
-   },
-   {
-    "cargo": "Médico do E.S.F.",
-    "vagas": 1
-   },
-   {
-    "cargo": "Orientador Social",
-    "vagas": 1
-   },
-   {
-    "cargo": "Professor de Educação Básica I Educação Infantil e Ensino Fundamental",
-    "vagas": 1
-   },
-   {
-    "cargo": "Professor de Educação Básica II AEE",
-    "vagas": 1
-   },
-   {
-    "cargo": "Professor de Educação Básica II Artes",
-    "vagas": 1
-   },
-   {
-    "cargo": "Professor de Educação Básica II Educação Física",
-    "vagas": 1
-   },
-   {
-    "cargo": "Professor de Educação Básica II Geografia",
-    "vagas": 1
-   },
-   {
-    "cargo": "Professor de Educação Básica II História",
-    "vagas": 1
-   },
-   {
-    "cargo": "Professor de Educação Básica II Inglês",
-    "vagas": 1
-   },
-   {
-    "cargo": "Professor de Educação Básica II Matemática",
-    "vagas": 1
-   },
-   {
-    "cargo": "Professor de Educação Básica II Língua Portuguesa",
-    "vagas": 1
-   },
-   {
-    "cargo": "Psicólogo",
-    "vagas": 1
-   },
-   {
-    "cargo": "Psicólogo do CRAS",
-    "vagas": 1
-   },
-   {
-    "cargo": "Psicólogo Educacional",
-    "vagas": 1
-   },
-   {
-    "cargo": "Psicopedagogo",
-    "vagas": 1
-   },
-   {
-    "cargo": "Responsável pelo Departamento Pessoal e Recursos Humanos",
-    "vagas": 1
-   },
-   {
-    "cargo": "Supervisor de Educação Básica",
-    "vagas": 1
-   },
-   {
-    "cargo": "Terapeuta Ocupacional",
-    "vagas": 1
-   },
-   {
-    "cargo": "Tesoureiro",
-    "vagas": 1
-   }
-  ],
-  "bancas": [
-   "GL Consultoria"
-  ],
-  "links": [],
-  "data_noticia": "2026-12-23",
-  "coletado_em": "2026-12-24T16:31:23Z"
- },
  "https://www.pciconcursos.com.br/noticias/prefeitura-de-pompeia-sp-abre-processo-seletivo-para-profissionais-da-educacao": {
   "inscricao_inicio": "2026-12-28",
   "inscricao_fim": "2027-01-07",
@@ -8808,50 +7587,6 @@
   "links": [],
   "data_noticia": "2026-12-21",
   "coletado_em": "2026-12-24T16:31:26Z"
- },
- "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-joao-das-duas-pontes-sp-anuncia-selecao-para-professores-enfermeiro-e-auxiliar-de-saude-bucal": {
-  "inscricao_inicio": "2026-12-22",
-  "inscricao_fim": "2026-12-28",
-  "site_inscricao": null,
-  "taxa_min": 60.0,
-  "taxa_max": 80.0,
-  "data_prova": null,
-  "isencao_inicio": null,
-  "isencao_fim": null,
-  "cargos": [
-   {
-    "cargo": "Auxiliar de Saúde Bucal",
-    "vagas": null
-   },
-   {
-    "cargo": "Enfermeiro de Atenção Primária à Saúde",
-    "vagas": 1
-   },
-   {
-    "cargo": "Professor Substituto PEB I Infantil",
-    "vagas": null
-   },
-   {
-    "cargo": "Professor Substituto PEB I Fundamental",
-    "vagas": null
-   },
-   {
-    "cargo": "Professor PEB II Língua Estrangeira Inglês",
-    "vagas": null
-   },
-   {
-    "cargo": "Professor de Atendimento Educacional Especializado AEE",
-    "vagas": null
-   },
-   {
-    "cargo": "Professor PEB I Oficina / Projeto ETI",
-    "vagas": 1
-   }
-  ],
-  "bancas": [],
-  "links": [],
-  "data_noticia": "2026-12-21",
-  "coletado_em": "2026-12-24T16:31:27Z"
  },
  "https://www.pciconcursos.com.br/noticias/prefeitura-de-sao-miguel-arcanjo-sp-abre-concurso-publico-com-14-vagas-e-cadastro-reserva": {
   "inscricao_inicio": "2026-12-23",
@@ -9581,36 +8316,6 @@
   "links": [],
   "data_noticia": "2026-12-23",
   "coletado_em": "2026-12-24T16:32:11Z"
- },
- "https://www.pciconcursos.com.br/noticias/cref13-ba-ba-abre-concurso-publico-com-vagas-de-nivel-superior-em-salvador": {
-  "inscricao_inicio": "2027-01-04",
-  "inscricao_fim": "2027-02-11",
-  "site_inscricao": null,
-  "taxa_min": 64.0,
-  "taxa_max": 64.0,
-  "data_prova": "2027-03-14",
-  "isencao_inicio": "2027-01-04",
-  "isencao_fim": "2027-01-05",
-  "cargos": [
-   {
-    "cargo": "Advogado",
-    "vagas": 1
-   },
-   {
-    "cargo": "Agente de Orientação e Fiscalização",
-    "vagas": 2
-   },
-   {
-    "cargo": "Assistente Financeiro",
-    "vagas": 1
-   }
-  ],
-  "bancas": [
-   "Access"
-  ],
-  "links": [],
-  "data_noticia": "2026-12-22",
-  "coletado_em": "2026-12-24T16:32:13Z"
  },
  "https://www.pciconcursos.com.br/noticias/ade-sampa-sp-mantem-selecao-para-cadastro-reserva-de-estagiarios-em-26-areas-de-nivel-superior": {
   "inscricao_inicio": "2026-01-01",
@@ -11812,5 +10517,604 @@
   "links": [],
   "data_noticia": "2026-12-25",
   "coletado_em": "2026-12-28T20:02:49Z"
+ },
+ "https://www.pciconcursos.com.br/noticias/cirsop-sp-abre-concurso-publico-com-salarios-de-ate-9000": {
+  "inscricao_inicio": "2026-12-14",
+  "inscricao_fim": "2027-01-14",
+  "site_inscricao": null,
+  "taxa_min": 60.0,
+  "taxa_max": 100.0,
+  "data_prova": null,
+  "isencao_inicio": null,
+  "isencao_fim": null,
+  "cargos": [],
+  "bancas": [
+   "GL Consultoria"
+  ],
+  "links": [],
+  "data_noticia": "2026-12-10",
+  "coletado_em": "2026-12-31T17:12:55Z"
+ },
+ "https://www.pciconcursos.com.br/noticias/comando-da-aeronautica-sp-abre-55-vagas-para-oficiais-aviadores-intendentes-e-de-infantaria": {
+  "inscricao_inicio": "2027-01-21",
+  "inscricao_fim": "2027-02-15",
+  "site_inscricao": null,
+  "taxa_min": 120.0,
+  "taxa_max": 120.0,
+  "data_prova": "2027-06-06",
+  "isencao_inicio": null,
+  "isencao_fim": null,
+  "cargos": [
+   {
+    "cargo": "Oficial Aviador",
+    "vagas": 10
+   },
+   {
+    "cargo": "Oficial Intendente",
+    "vagas": 25
+   },
+   {
+    "cargo": "Oficial de Infantaria da Aeronáutica",
+    "vagas": 20
+   }
+  ],
+  "bancas": [],
+  "links": [],
+  "data_noticia": "2026-12-30",
+  "coletado_em": "2026-12-31T17:12:57Z"
+ },
+ "https://www.pciconcursos.com.br/noticias/prefeitura-de-ilhabela-sp-abre-selecao-para-formadores-desportivos-com-salarios-de-2850": {
+  "inscricao_inicio": "2027-01-04",
+  "inscricao_fim": "2027-01-05",
+  "site_inscricao": null,
+  "taxa_min": null,
+  "taxa_max": null,
+  "data_prova": null,
+  "isencao_inicio": null,
+  "isencao_fim": null,
+  "cargos": [
+   {
+    "cargo": "Formador Desportivo, modalidade Beach Tennis",
+    "vagas": 1
+   },
+   {
+    "cargo": "Formador Desportivo, modalidade Futevôlei",
+    "vagas": 1
+   },
+   {
+    "cargo": "Formador Desportivo, modalidade Basquete",
+    "vagas": 1
+   }
+  ],
+  "bancas": [],
+  "links": [],
+  "data_noticia": "2026-12-29",
+  "coletado_em": "2026-12-31T17:12:59Z"
+ },
+ "https://www.pciconcursos.com.br/noticias/prefeitura-de-brotas-sp-abre-processo-seletivo-para-professores-com-50-vagas-e-cadastro-reserva": {
+  "inscricao_inicio": "2026-12-31",
+  "inscricao_fim": "2027-01-08",
+  "site_inscricao": "www.inepam.org.br",
+  "taxa_min": 75.0,
+  "taxa_max": 75.0,
+  "data_prova": "2027-01-17",
+  "isencao_inicio": null,
+  "isencao_fim": null,
+  "cargos": [
+   {
+    "cargo": "Professor de Educação Infantil",
+    "vagas": 23
+   },
+   {
+    "cargo": "Professor de Ensino Fundamental",
+    "vagas": 26
+   }
+  ],
+  "bancas": [],
+  "links": [],
+  "data_noticia": "2026-12-31",
+  "coletado_em": "2026-12-31T17:13:00Z"
+ },
+ "https://www.pciconcursos.com.br/noticias/prefeitura-de-aguas-de-lindoia-sp-abre-selecao-para-cadastro-reserva-de-professores-com-salarios-de-ate-3999": {
+  "inscricao_inicio": "2027-01-04",
+  "inscricao_fim": "2027-01-15",
+  "site_inscricao": "www.inepam.org.br",
+  "taxa_min": 85.0,
+  "taxa_max": 85.0,
+  "data_prova": null,
+  "isencao_inicio": null,
+  "isencao_fim": null,
+  "cargos": [],
+  "bancas": [],
+  "links": [],
+  "data_noticia": "2026-12-29",
+  "coletado_em": "2026-12-31T17:13:02Z"
+ },
+ "https://www.pciconcursos.com.br/noticias/prefeitura-de-bariri-sp-abre-processo-seletivo-para-professor-de-educacao-especial": {
+  "inscricao_inicio": "2026-12-30",
+  "inscricao_fim": "2027-01-13",
+  "site_inscricao": null,
+  "taxa_min": null,
+  "taxa_max": null,
+  "data_prova": null,
+  "isencao_inicio": null,
+  "isencao_fim": null,
+  "cargos": [
+   {
+    "cargo": "Professor de Educação Básica II Educação Especial",
+    "vagas": null
+   }
+  ],
+  "bancas": [],
+  "links": [],
+  "data_noticia": "2026-12-29",
+  "coletado_em": "2026-12-31T17:13:03Z"
+ },
+ "https://www.pciconcursos.com.br/noticias/prefeitura-de-cajuru-sp-abre-selecao-para-cadastro-reserva-de-professores-com-nivel-superior": {
+  "inscricao_inicio": "2026-12-30",
+  "inscricao_fim": "2027-01-10",
+  "site_inscricao": "www.consesp.com.br",
+  "taxa_min": 90.0,
+  "taxa_max": 90.0,
+  "data_prova": "2027-01-17",
+  "isencao_inicio": null,
+  "isencao_fim": null,
+  "cargos": [],
+  "bancas": [
+   "Consesp"
+  ],
+  "links": [],
+  "data_noticia": "2026-12-30",
+  "coletado_em": "2026-12-31T17:13:05Z"
+ },
+ "https://www.pciconcursos.com.br/noticias/prefeitura-de-jardinopolis-sp-abre-10-vagas-e-cadastro-reserva-para-professores-de-nivel-superior": {
+  "inscricao_inicio": "2026-12-30",
+  "inscricao_fim": "2027-01-04",
+  "site_inscricao": null,
+  "taxa_min": null,
+  "taxa_max": null,
+  "data_prova": "2027-01-10",
+  "isencao_inicio": null,
+  "isencao_fim": null,
+  "cargos": [
+   {
+    "cargo": "Professor de Educação Básica I PEB I",
+    "vagas": 1
+   },
+   {
+    "cargo": "Professor de Educação Básica II Arte",
+    "vagas": 1
+   },
+   {
+    "cargo": "Professor de Educação Básica II Língua Portuguesa",
+    "vagas": 1
+   },
+   {
+    "cargo": "Professor de Educação Básica II Matemática",
+    "vagas": 1
+   },
+   {
+    "cargo": "Professor de Educação Básica II Inglês",
+    "vagas": 1
+   },
+   {
+    "cargo": "Professor de Educação Básica II Educação Física",
+    "vagas": 1
+   },
+   {
+    "cargo": "Professor de Educação Básica II Ciências",
+    "vagas": 1
+   },
+   {
+    "cargo": "Professor de Educação Básica II História",
+    "vagas": 1
+   },
+   {
+    "cargo": "Professor de Educação Básica II Geografia",
+    "vagas": 1
+   }
+  ],
+  "bancas": [],
+  "links": [],
+  "data_noticia": "2026-12-29",
+  "coletado_em": "2026-12-31T17:13:07Z"
+ },
+ "https://www.pciconcursos.com.br/noticias/prefeitura-de-luiziania-sp-abre-concurso-e-processo-seletivo-com-12-vagas-e-salarios-de-ate-14798": {
+  "inscricao_inicio": "2027-01-06",
+  "inscricao_fim": "2027-01-19",
+  "site_inscricao": null,
+  "taxa_min": 50.0,
+  "taxa_max": 80.0,
+  "data_prova": "2027-01-31",
+  "isencao_inicio": "2027-01-06",
+  "isencao_fim": "2027-01-07",
+  "cargos": [
+   {
+    "cargo": "Auxiliar de Enfermagem II",
+    "vagas": 1
+   },
+   {
+    "cargo": "Dentista I",
+    "vagas": 1
+   },
+   {
+    "cargo": "Enfermeiro Padrão",
+    "vagas": 1
+   },
+   {
+    "cargo": "Fisioterapeuta",
+    "vagas": 1
+   },
+   {
+    "cargo": "Professor de Educação Básica, Ensino Infantil de 4 a 5 anos",
+    "vagas": 1
+   },
+   {
+    "cargo": "Psicólogo",
+    "vagas": 1
+   },
+   {
+    "cargo": "Visitador Sanitário",
+    "vagas": 1
+   },
+   {
+    "cargo": "Diretor de Escola",
+    "vagas": 1
+   },
+   {
+    "cargo": "Eletricista",
+    "vagas": 1
+   },
+   {
+    "cargo": "Enfermeiro ESF",
+    "vagas": 1
+   },
+   {
+    "cargo": "Médico ESF",
+    "vagas": 1
+   },
+   {
+    "cargo": "Técnico de Enfermagem",
+    "vagas": 1
+   }
+  ],
+  "bancas": [],
+  "links": [],
+  "data_noticia": "2026-12-29",
+  "coletado_em": "2026-12-31T17:13:08Z"
+ },
+ "https://www.pciconcursos.com.br/noticias/prefeitura-de-panorama-sp-abre-selecao-para-secretario-escolar-e-professor-de-educacao-especial": {
+  "inscricao_inicio": "2026-12-31",
+  "inscricao_fim": "2027-01-12",
+  "site_inscricao": "portal.imperioconcursos.com.br",
+  "taxa_min": 40.0,
+  "taxa_max": 60.0,
+  "data_prova": "2027-01-24",
+  "isencao_inicio": null,
+  "isencao_fim": null,
+  "cargos": [],
+  "bancas": [],
+  "links": [],
+  "data_noticia": "2026-12-30",
+  "coletado_em": "2026-12-31T17:13:10Z"
+ },
+ "https://www.pciconcursos.com.br/noticias/prefeitura-de-queiroz-sp-abre-concurso-publico-com-17-vagas-e-salarios-de-ate-15048": {
+  "inscricao_inicio": "2026-12-31",
+  "inscricao_fim": "2027-01-13",
+  "site_inscricao": null,
+  "taxa_min": 40.0,
+  "taxa_max": 80.0,
+  "data_prova": "2027-01-24",
+  "isencao_inicio": null,
+  "isencao_fim": null,
+  "cargos": [
+   {
+    "cargo": "Merendeira",
+    "vagas": 1
+   },
+   {
+    "cargo": "Operador de Máquina",
+    "vagas": 2
+   },
+   {
+    "cargo": "Auxiliar de Farmácia",
+    "vagas": 1
+   },
+   {
+    "cargo": "Técnico de Enfermagem",
+    "vagas": 1
+   },
+   {
+    "cargo": "Nutricionista",
+    "vagas": null
+   },
+   {
+    "cargo": "Médico Clínico Geral",
+    "vagas": null
+   },
+   {
+    "cargo": "Fonoaudiólogo",
+    "vagas": 1
+   },
+   {
+    "cargo": "Educador Físico",
+    "vagas": 1
+   },
+   {
+    "cargo": "Psicopedagogo",
+    "vagas": 2
+   },
+   {
+    "cargo": "Diretor de Escola",
+    "vagas": 3
+   },
+   {
+    "cargo": "Supervisor de Ensino Municipal",
+    "vagas": 1
+   }
+  ],
+  "bancas": [],
+  "links": [],
+  "data_noticia": "2026-12-30",
+  "coletado_em": "2026-12-31T17:13:12Z"
+ },
+ "https://www.pciconcursos.com.br/noticias/prefeitura-de-santa-cruz-do-rio-pardo-sp-abre-selecao-para-cadastro-reserva-na-educacao-e-assistencia-social": {
+  "inscricao_inicio": "2026-12-29",
+  "inscricao_fim": "2027-01-15",
+  "site_inscricao": "www.publiconsult.com.br",
+  "taxa_min": 13.65,
+  "taxa_max": 13.65,
+  "data_prova": "2027-01-31",
+  "isencao_inicio": null,
+  "isencao_fim": "2026-12-31",
+  "cargos": [],
+  "bancas": [
+   "Publiconsult"
+  ],
+  "links": [],
+  "data_noticia": "2026-12-29",
+  "coletado_em": "2026-12-31T17:13:13Z"
+ },
+ "https://www.pciconcursos.com.br/noticias/prefeitura-de-santo-antonio-do-aracangua-sp-abre-processo-seletivo-para-cadastro-reserva": {
+  "inscricao_inicio": "2026-12-26",
+  "inscricao_fim": "2027-01-07",
+  "site_inscricao": null,
+  "taxa_min": 40.0,
+  "taxa_max": 60.0,
+  "data_prova": "2027-01-24",
+  "isencao_inicio": null,
+  "isencao_fim": null,
+  "cargos": [],
+  "bancas": [],
+  "links": [],
+  "data_noticia": "2026-12-30",
+  "coletado_em": "2026-12-31T17:13:15Z"
+ },
+ "https://www.pciconcursos.com.br/noticias/prefeitura-de-palmares-paulista-sp-abre-processo-seletivo-para-educacao": {
+  "inscricao_inicio": "2027-01-04",
+  "inscricao_fim": "2027-01-14",
+  "site_inscricao": null,
+  "taxa_min": 80.0,
+  "taxa_max": 80.0,
+  "data_prova": "2027-01-24",
+  "isencao_inicio": null,
+  "isencao_fim": null,
+  "cargos": [],
+  "bancas": [
+   "Aplicativa"
+  ],
+  "links": [],
+  "data_noticia": "2026-12-29",
+  "coletado_em": "2026-12-31T17:13:16Z"
+ },
+ "https://www.pciconcursos.com.br/noticias/prefeitura-de-palmares-paulista-sp-abre-concurso-publico-com-salarios-de-ate-6156": {
+  "inscricao_inicio": "2027-01-04",
+  "inscricao_fim": "2027-01-21",
+  "site_inscricao": null,
+  "taxa_min": 50.0,
+  "taxa_max": 100.0,
+  "data_prova": "2027-01-31",
+  "isencao_inicio": null,
+  "isencao_fim": null,
+  "cargos": [
+   {
+    "cargo": "Motorista",
+    "vagas": 1
+   },
+   {
+    "cargo": "Agente Comunitário de Saúde",
+    "vagas": 1
+   },
+   {
+    "cargo": "Agente de Controle de Vetores",
+    "vagas": 1
+   },
+   {
+    "cargo": "PEB I",
+    "vagas": 4
+   },
+   {
+    "cargo": "PEB II Educação Física",
+    "vagas": 2
+   },
+   {
+    "cargo": "PEB II Inglês",
+    "vagas": null
+   },
+   {
+    "cargo": "Diretor de Escola",
+    "vagas": 1
+   },
+   {
+    "cargo": "Coordenador Pedagógico",
+    "vagas": 1
+   }
+  ],
+  "bancas": [
+   "Aplicativa"
+  ],
+  "links": [],
+  "data_noticia": "2026-12-30",
+  "coletado_em": "2026-12-31T17:13:18Z"
+ },
+ "https://www.pciconcursos.com.br/noticias/crea-am-concurso-publico-oferece-19-vagas-e-formacao-de-cadastro-reserva-em-manaus": {
+  "inscricao_inicio": "2027-01-12",
+  "inscricao_fim": "2027-02-18",
+  "site_inscricao": "www.access.org.br",
+  "taxa_min": 90.0,
+  "taxa_max": 120.0,
+  "data_prova": "2027-04-04",
+  "isencao_inicio": null,
+  "isencao_fim": null,
+  "cargos": [
+   {
+    "cargo": "Técnico em Segurança do Trabalho, em Manaus",
+    "vagas": 1
+   },
+   {
+    "cargo": "Profissional de Fiscalização, em Manaus",
+    "vagas": 15
+   },
+   {
+    "cargo": "Profissional de Tecnologia da Informação, área de Desenvolvimento, em Manaus",
+    "vagas": 1
+   },
+   {
+    "cargo": "Profissional do Sistema, em Manaus",
+    "vagas": 2
+   }
+  ],
+  "bancas": [
+   "Access"
+  ],
+  "links": [],
+  "data_noticia": "2026-12-30",
+  "coletado_em": "2026-12-31T17:13:20Z"
+ },
+ "https://www.pciconcursos.com.br/noticias/cref13-ba-retifica-concurso-publico-com-tres-vagas-de-nivel-superior-em-salvador": {
+  "inscricao_inicio": "2027-01-04",
+  "inscricao_fim": "2027-02-11",
+  "site_inscricao": null,
+  "taxa_min": 64.0,
+  "taxa_max": 64.0,
+  "data_prova": "2027-03-14",
+  "isencao_inicio": "2027-01-04",
+  "isencao_fim": "2027-01-05",
+  "cargos": [
+   {
+    "cargo": "Agente de Orientação e Fiscalização",
+    "vagas": 2
+   },
+   {
+    "cargo": "Assistente Financeiro",
+    "vagas": 1
+   }
+  ],
+  "bancas": [
+   "Access"
+  ],
+  "links": [],
+  "data_noticia": "2026-12-29",
+  "coletado_em": "2026-12-31T17:13:21Z"
+ },
+ "https://www.pciconcursos.com.br/noticias/agu-df-abre-concursos-com-170-vagas-para-advogados-e-procuradores": {
+  "inscricao_inicio": "2027-01-06",
+  "inscricao_fim": "2027-01-28",
+  "site_inscricao": null,
+  "taxa_min": 96.0,
+  "taxa_max": 96.0,
+  "data_prova": "2027-03-21",
+  "isencao_inicio": "2027-01-06",
+  "isencao_fim": "2027-01-12",
+  "cargos": [
+   {
+    "cargo": "Advogado da União",
+    "vagas": 50
+   },
+   {
+    "cargo": "Procurador da Fazenda Nacional",
+    "vagas": 50
+   },
+   {
+    "cargo": "Procurador Federal de 2ª Categoria",
+    "vagas": 50
+   },
+   {
+    "cargo": "Procurador do Banco Central do Brasil",
+    "vagas": 20
+   }
+  ],
+  "bancas": [
+   "Cebraspe"
+  ],
+  "links": [],
+  "data_noticia": "2026-12-30",
+  "coletado_em": "2026-12-31T17:13:23Z"
+ },
+ "https://www.pciconcursos.com.br/noticias/defensoria-publica-da-uniao-df-abre-concurso-com-subsidio-de-28955": {
+  "inscricao_inicio": "2026-12-31",
+  "inscricao_fim": "2027-01-25",
+  "site_inscricao": null,
+  "taxa_min": 300.0,
+  "taxa_max": 300.0,
+  "data_prova": "2027-03-14",
+  "isencao_inicio": "2026-12-31",
+  "isencao_fim": "2027-01-05",
+  "cargos": [
+   {
+    "cargo": "Defensor Público Federal de Segunda Categoria",
+    "vagas": 14
+   }
+  ],
+  "bancas": [
+   "Cebraspe"
+  ],
+  "links": [],
+  "data_noticia": "2026-12-30",
+  "coletado_em": "2026-12-31T17:13:24Z"
+ },
+ "https://www.pciconcursos.com.br/noticias/cro-pr-prorroga-inscricoes-de-concurso-publico-com-12-vagas-e-salarios-de-ate-14318": {
+  "inscricao_inicio": "2026-11-30",
+  "inscricao_fim": "2027-01-14",
+  "site_inscricao": null,
+  "taxa_min": 70.0,
+  "taxa_max": 100.0,
+  "data_prova": "2027-02-28",
+  "isencao_inicio": "2026-11-30",
+  "isencao_fim": "2026-12-02",
+  "cargos": [
+   {
+    "cargo": "Auxiliar Administrativo",
+    "vagas": 3
+   },
+   {
+    "cargo": "Técnico em Informática",
+    "vagas": 1
+   },
+   {
+    "cargo": "Analista de Conteúdo e IA",
+    "vagas": 1
+   },
+   {
+    "cargo": "Analista de Recursos Humanos",
+    "vagas": 1
+   },
+   {
+    "cargo": "Contador",
+    "vagas": 1
+   },
+   {
+    "cargo": "Procurador Jurídico",
+    "vagas": 1
+   },
+   {
+    "cargo": "Fiscal",
+    "vagas": 2
+   }
+  ],
+  "bancas": [],
+  "links": [],
+  "data_noticia": "2026-12-29",
+  "coletado_em": "2026-12-31T17:13:26Z"
  }
 }
